@@ -1,0 +1,6 @@
+dspy-ai
+pydantic
+requests
+beautifulsoup4
+pandas
+lxml

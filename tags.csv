@@ -1,0 +1,1682 @@
+link,tag,tag_type
+https://en.wikipedia.org/wiki/Sustainable_agriculture,sustainable agriculture,Concept
+https://en.wikipedia.org/wiki/Sustainable_agriculture,ecosystem services,Concept
+https://en.wikipedia.org/wiki/Sustainable_agriculture,sustainable food systems,Concept
+https://en.wikipedia.org/wiki/Sustainable_agriculture,climate change,Environmental Issue
+https://en.wikipedia.org/wiki/Sustainable_agriculture,greenhouse gas emissions,Environmental Issue
+https://en.wikipedia.org/wiki/Sustainable_agriculture,water scarcity,Environmental Issue
+https://en.wikipedia.org/wiki/Sustainable_agriculture,water pollution,Environmental Issue
+https://en.wikipedia.org/wiki/Sustainable_agriculture,land degradation,Environmental Issue
+https://en.wikipedia.org/wiki/Sustainable_agriculture,deforestation,Environmental Issue
+https://en.wikipedia.org/wiki/Sustainable_agriculture,environment friendly methods,Method
+https://en.wikipedia.org/wiki/Sustainable_agriculture,permaculture,Method
+https://en.wikipedia.org/wiki/Sustainable_agriculture,agroforestry,Method
+https://en.wikipedia.org/wiki/Sustainable_agriculture,mixed farming,Method
+https://en.wikipedia.org/wiki/Sustainable_agriculture,multiple cropping,Method
+https://en.wikipedia.org/wiki/Sustainable_agriculture,crop rotation,Method
+https://en.wikipedia.org/wiki/Sustainable_agriculture,land sparing,Method
+https://en.wikipedia.org/wiki/Sustainable_agriculture,intensive agriculture,Method
+https://en.wikipedia.org/wiki/Sustainable_agriculture,dietary shifts,Concept
+https://en.wikipedia.org/wiki/Sustainable_agriculture,sustainable diets,Concept
+https://en.wikipedia.org/wiki/Sustainable_agriculture,organic certification,Certification
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Rainforest Alliance,Certification
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Fair Trade,Certification
+https://en.wikipedia.org/wiki/Sustainable_agriculture,UTZ Certified,Certification
+https://en.wikipedia.org/wiki/Sustainable_agriculture,GlobalGAP,Certification
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Bird Friendly,Certification
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Common Code for the Coffee Community (4C),Certification
+https://en.wikipedia.org/wiki/Sustainable_agriculture,USDA,Organization
+https://en.wikipedia.org/wiki/Sustainable_agriculture,sustainable farming,Concept
+https://en.wikipedia.org/wiki/Sustainable_agriculture,carrying capacity,Concept
+https://en.wikipedia.org/wiki/Sustainable_agriculture,planetary boundaries,Concept
+https://en.wikipedia.org/wiki/Sustainable_agriculture,reconciliation ecology,Concept
+https://en.wikipedia.org/wiki/Sustainable_agriculture,farmers,Person
+https://en.wikipedia.org/wiki/Sustainable_agriculture,livelihood,Concept
+https://en.wikipedia.org/wiki/Sustainable_agriculture,AI,Technology
+https://en.wikipedia.org/wiki/Sustainable_agriculture,sustainable agricultural systems,Field
+https://en.wikipedia.org/wiki/Sustainable_agriculture,resource optimization,Application
+https://en.wikipedia.org/wiki/Sustainable_agriculture,crop health monitoring,Application
+https://en.wikipedia.org/wiki/Sustainable_agriculture,yield prediction,Application
+https://en.wikipedia.org/wiki/Sustainable_agriculture,AI-controlled irrigation systems,Technology
+https://en.wikipedia.org/wiki/Sustainable_agriculture,sensors,Technology
+https://en.wikipedia.org/wiki/Sustainable_agriculture,soil moisture levels,Environmental Factor
+https://en.wikipedia.org/wiki/Sustainable_agriculture,weather conditions,Environmental Factor
+https://en.wikipedia.org/wiki/Sustainable_agriculture,water management technology,Technology
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Artificial intelligence (AI) mobile soil analysis,Technology
+https://en.wikipedia.org/wiki/Sustainable_agriculture,soil fertility,Environmental Factor
+https://en.wikipedia.org/wiki/Sustainable_agriculture,ecological footprint,Environmental Impact
+https://en.wikipedia.org/wiki/Sustainable_agriculture,soil nutrient levels,Environmental Factor
+https://en.wikipedia.org/wiki/Sustainable_agriculture,intelligent systems,Technology
+https://en.wikipedia.org/wiki/Sustainable_agriculture,weeds,Pest
+https://en.wikipedia.org/wiki/Sustainable_agriculture,pests,Pest
+https://en.wikipedia.org/wiki/Sustainable_agriculture,plant disease,Disease
+https://en.wikipedia.org/wiki/Sustainable_agriculture,farming productivity,Economic Factor
+https://en.wikipedia.org/wiki/Sustainable_agriculture,agroecology,Field
+https://en.wikipedia.org/wiki/Sustainable_agriculture,biodiversity,Environmental Factor
+https://en.wikipedia.org/wiki/Sustainable_agriculture,digitalization,Technology
+https://en.wikipedia.org/wiki/Sustainable_agriculture,precision breeding,Technology
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Agrivoltaics,Technology
+https://en.wikipedia.org/wiki/Sustainable_agriculture,solar panels,Technology
+https://en.wikipedia.org/wiki/Sustainable_agriculture,clean energy,Resource
+https://en.wikipedia.org/wiki/Sustainable_agriculture,land use,Environmental Factor
+https://en.wikipedia.org/wiki/Sustainable_agriculture,microclimates,Environmental Factor
+https://en.wikipedia.org/wiki/Sustainable_agriculture,eco-friendly farming practices,Practice
+https://en.wikipedia.org/wiki/Sustainable_agriculture,excessive tilling,Practice
+https://en.wikipedia.org/wiki/Sustainable_agriculture,erosion,Environmental Damage
+https://en.wikipedia.org/wiki/Sustainable_agriculture,irrigation,Practice
+https://en.wikipedia.org/wiki/Sustainable_agriculture,drainage,Infrastructure
+https://en.wikipedia.org/wiki/Sustainable_agriculture,salinization,Environmental Damage
+https://en.wikipedia.org/wiki/Sustainable_agriculture,soil,Environmental Factor
+https://en.wikipedia.org/wiki/Sustainable_agriculture,nutrients,Environmental Factor
+https://en.wikipedia.org/wiki/Sustainable_agriculture,water resources,Resource
+https://en.wikipedia.org/wiki/Sustainable_agriculture,soil conservation,Practice
+https://en.wikipedia.org/wiki/Sustainable_agriculture,nutrient depletion,Problem
+https://en.wikipedia.org/wiki/Sustainable_agriculture,yields,Agricultural Output
+https://en.wikipedia.org/wiki/Sustainable_agriculture,natural gas,Non-renewable Resource
+https://en.wikipedia.org/wiki/Sustainable_agriculture,mineral ores,Non-renewable Resource
+https://en.wikipedia.org/wiki/Sustainable_agriculture,fertilizer,Agricultural Input
+https://en.wikipedia.org/wiki/Sustainable_agriculture,manure,Agricultural Input
+https://en.wikipedia.org/wiki/Sustainable_agriculture,eutrophication,Environmental Problem
+https://en.wikipedia.org/wiki/Sustainable_agriculture,rainforest destruction,Environmental Problem
+https://en.wikipedia.org/wiki/Sustainable_agriculture,animal fodder,Agricultural Product
+https://en.wikipedia.org/wiki/Sustainable_agriculture,cereal production,Agricultural Product
+https://en.wikipedia.org/wiki/Sustainable_agriculture,cash crop,Agricultural Product
+https://en.wikipedia.org/wiki/Sustainable_agriculture,food crops,Agricultural Product
+https://en.wikipedia.org/wiki/Sustainable_agriculture,aquaculture,Agricultural Practice
+https://en.wikipedia.org/wiki/Sustainable_agriculture,nitrates,Chemical Compound
+https://en.wikipedia.org/wiki/Sustainable_agriculture,leaching of nitrates,Environmental Problem
+https://en.wikipedia.org/wiki/Sustainable_agriculture,phosphorus,Nutrient
+https://en.wikipedia.org/wiki/Sustainable_agriculture,potassium,Nutrient
+https://en.wikipedia.org/wiki/Sustainable_agriculture,long-term crop rotations,Agricultural Practice
+https://en.wikipedia.org/wiki/Sustainable_agriculture,flooding of the Nile,Natural Process
+https://en.wikipedia.org/wiki/Sustainable_agriculture,biochar,Soil Amendment
+https://en.wikipedia.org/wiki/Sustainable_agriculture,crop and livestock landraces,Biological Resource
+https://en.wikipedia.org/wiki/Sustainable_agriculture,drought,Problem
+https://en.wikipedia.org/wiki/Sustainable_agriculture,lack of nutrients,Problem
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Phosphate,Chemical
+https://en.wikipedia.org/wiki/Sustainable_agriculture,nitrogen,Chemical
+https://en.wikipedia.org/wiki/Sustainable_agriculture,photosynthesis,Process
+https://en.wikipedia.org/wiki/Sustainable_agriculture,energy transfer,Process
+https://en.wikipedia.org/wiki/Sustainable_agriculture,signal transduction,Process
+https://en.wikipedia.org/wiki/Sustainable_agriculture,macromolecular biosynthesis,Process
+https://en.wikipedia.org/wiki/Sustainable_agriculture,respiration,Process
+https://en.wikipedia.org/wiki/Sustainable_agriculture,root ramification,Process
+https://en.wikipedia.org/wiki/Sustainable_agriculture,seed formation,Process
+https://en.wikipedia.org/wiki/Sustainable_agriculture,disease resistance,Trait
+https://en.wikipedia.org/wiki/Sustainable_agriculture,inorganic phosphorus,Chemical
+https://en.wikipedia.org/wiki/Sustainable_agriculture,organic phosphorus,Chemical
+https://en.wikipedia.org/wiki/Sustainable_agriculture,soil biomass,Concept
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Phosphorus fertilizers,Product
+https://en.wikipedia.org/wiki/Sustainable_agriculture,soil microbial life,Concept
+https://en.wikipedia.org/wiki/Sustainable_agriculture,rock phosphate,Resource
+https://en.wikipedia.org/wiki/Sustainable_agriculture,non-renewable resource,Concept
+https://en.wikipedia.org/wiki/Sustainable_agriculture,peak phosphorus,Concept
+https://en.wikipedia.org/wiki/Sustainable_agriculture,macronutrient,Nutrient
+https://en.wikipedia.org/wiki/Sustainable_agriculture,water retention,Trait
+https://en.wikipedia.org/wiki/Sustainable_agriculture,nutrient value,Trait
+https://en.wikipedia.org/wiki/Sustainable_agriculture,taste,Trait
+https://en.wikipedia.org/wiki/Sustainable_agriculture,color,Trait
+https://en.wikipedia.org/wiki/Sustainable_agriculture,texture,Trait
+https://en.wikipedia.org/wiki/Sustainable_agriculture,grains,Crop
+https://en.wikipedia.org/wiki/Sustainable_agriculture,fruits,Crop
+https://en.wikipedia.org/wiki/Sustainable_agriculture,vegetables,Crop
+https://en.wikipedia.org/wiki/Sustainable_agriculture,rice,Crop
+https://en.wikipedia.org/wiki/Sustainable_agriculture,wheat,Crop
+https://en.wikipedia.org/wiki/Sustainable_agriculture,millets,Crop
+https://en.wikipedia.org/wiki/Sustainable_agriculture,sugar,Crop
+https://en.wikipedia.org/wiki/Sustainable_agriculture,corn,Crop
+https://en.wikipedia.org/wiki/Sustainable_agriculture,soybeans,Crop
+https://en.wikipedia.org/wiki/Sustainable_agriculture,palm oil,Crop
+https://en.wikipedia.org/wiki/Sustainable_agriculture,coffee,Crop
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Potassium chloride,Chemical
+https://en.wikipedia.org/wiki/Sustainable_agriculture,KCl,Chemical
+https://en.wikipedia.org/wiki/Sustainable_agriculture,chloride,Chemical
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Clˉ,Chemical
+https://en.wikipedia.org/wiki/Sustainable_agriculture,soil health,Concept
+https://en.wikipedia.org/wiki/Sustainable_agriculture,soil salinity,EnvironmentalFactor
+https://en.wikipedia.org/wiki/Sustainable_agriculture,nutrient availability,EnvironmentalFactor
+https://en.wikipedia.org/wiki/Sustainable_agriculture,ion's biocidal effect,ChemicalEffect
+https://en.wikipedia.org/wiki/Sustainable_agriculture,soil organisms,Organism
+https://en.wikipedia.org/wiki/Sustainable_agriculture,plants,Organism
+https://en.wikipedia.org/wiki/Sustainable_agriculture,soil biodiversity,EcologicalConcept
+https://en.wikipedia.org/wiki/Sustainable_agriculture,agricultural productivity,AgriculturalConcept
+https://en.wikipedia.org/wiki/Sustainable_agriculture,chloride-free fertilizers,AgriculturalProduct
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Intergovernmental Panel on Climate Change,Organization
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Earth's ice-free land area,GeographicalConcept
+https://en.wikipedia.org/wiki/Sustainable_agriculture,human-induced degradation,EnvironmentalIssue
+https://en.wikipedia.org/wiki/Sustainable_agriculture,soil erosion,EnvironmentalProcess
+https://en.wikipedia.org/wiki/Sustainable_agriculture,agricultural fields,LandUse
+https://en.wikipedia.org/wiki/Sustainable_agriculture,no tillage,AgriculturalPractice
+https://en.wikipedia.org/wiki/Sustainable_agriculture,conventional tillage,AgriculturalPractice
+https://en.wikipedia.org/wiki/Sustainable_agriculture,soil formation rate,EnvironmentalProcess
+https://en.wikipedia.org/wiki/Sustainable_agriculture,dry land,LandType
+https://en.wikipedia.org/wiki/Sustainable_agriculture,southern Africa,GeographicalRegion
+https://en.wikipedia.org/wiki/Sustainable_agriculture,crop yields,AgriculturalProduct
+https://en.wikipedia.org/wiki/Sustainable_agriculture,wheat farms,LandUse
+https://en.wikipedia.org/wiki/Sustainable_agriculture,sustainable practices,AgriculturalPractice
+https://en.wikipedia.org/wiki/Sustainable_agriculture,conventional methods,AgriculturalPractice
+https://en.wikipedia.org/wiki/Sustainable_agriculture,soil quality,EnvironmentalFactor
+https://en.wikipedia.org/wiki/Sustainable_agriculture,organic matter,SoilComponent
+https://en.wikipedia.org/wiki/Sustainable_agriculture,microbial populations,Organism
+https://en.wikipedia.org/wiki/Sustainable_agriculture,nutrient content,SoilComponent
+https://en.wikipedia.org/wiki/Sustainable_agriculture,net returns,EconomicConcept
+https://en.wikipedia.org/wiki/Sustainable_agriculture,input costs,EconomicConcept
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Improper soil management,AgriculturalPractice
+https://en.wikipedia.org/wiki/Sustainable_agriculture,food,AgriculturalProduct
+https://en.wikipedia.org/wiki/Sustainable_agriculture,carbon level in soil,EnvironmentalFactor
+https://en.wikipedia.org/wiki/Sustainable_agriculture,soil structure,EnvironmentalFactor
+https://en.wikipedia.org/wiki/Sustainable_agriculture,crop growth,AgriculturalConcept
+https://en.wikipedia.org/wiki/Sustainable_agriculture,ecosystem functioning,EcologicalConcept
+https://en.wikipedia.org/wiki/Sustainable_agriculture,carbon sequestration,EnvironmentalProcess
+https://en.wikipedia.org/wiki/Sustainable_agriculture,carbon sink,EnvironmentalConcept
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Soil management techniques,AgriculturalPractice
+https://en.wikipedia.org/wiki/Sustainable_agriculture,no-till farming,AgriculturalPractice
+https://en.wikipedia.org/wiki/Sustainable_agriculture,keyline design,AgriculturalPractice
+https://en.wikipedia.org/wiki/Sustainable_agriculture,windbreaks,AgriculturalPractice
+https://en.wikipedia.org/wiki/Sustainable_agriculture,wind erosion,EnvironmentalProcess
+https://en.wikipedia.org/wiki/Sustainable_agriculture,reincorporation of organic matter,AgriculturalPractice
+https://en.wikipedia.org/wiki/Sustainable_agriculture,water run-off,Environmental Issue
+https://en.wikipedia.org/wiki/Sustainable_agriculture,global population,Demographic
+https://en.wikipedia.org/wiki/Sustainable_agriculture,food demand,Economic Factor
+https://en.wikipedia.org/wiki/Sustainable_agriculture,land-use planning,Management Practice
+https://en.wikipedia.org/wiki/Sustainable_agriculture,land-use changes,Environmental Impact
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Wadi Ziqlab,Geographical Location
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Middle East,Geographical Location
+https://en.wikipedia.org/wiki/Sustainable_agriculture,livestock,Agricultural Product
+https://en.wikipedia.org/wiki/Sustainable_agriculture,olives,Agricultural Product
+https://en.wikipedia.org/wiki/Sustainable_agriculture,20th century,Temporal
+https://en.wikipedia.org/wiki/Sustainable_agriculture,poverty,Socioeconomic Condition
+https://en.wikipedia.org/wiki/Sustainable_agriculture,environmentally sound land practices,Management Practice
+https://en.wikipedia.org/wiki/Sustainable_agriculture,developing countries,Geographical Region
+https://en.wikipedia.org/wiki/Sustainable_agriculture,rural poverty,Socioeconomic Condition
+https://en.wikipedia.org/wiki/Sustainable_agriculture,smallholder farmers,Social Group
+https://en.wikipedia.org/wiki/Sustainable_agriculture,unsustainable agricultural practices,Agricultural Practice
+https://en.wikipedia.org/wiki/Sustainable_agriculture,agriculture,Land Use
+https://en.wikipedia.org/wiki/Sustainable_agriculture,zoonotic disease,Disease
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Coronavirus disease 2019,Disease
+https://en.wikipedia.org/wiki/Sustainable_agriculture,natural buffers,Ecological Feature
+https://en.wikipedia.org/wiki/Sustainable_agriculture,humans,Social Group
+https://en.wikipedia.org/wiki/Sustainable_agriculture,animals,Biological Entity
+https://en.wikipedia.org/wiki/Sustainable_agriculture,genetically similar animals,Biological Entity
+https://en.wikipedia.org/wiki/Sustainable_agriculture,land surface,Geographical Feature
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Norse settlers,Social Group
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Vikings,Social Group
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Faroe Islands,Geographical Location
+https://en.wikipedia.org/wiki/Sustainable_agriculture,North Atlantic,Geographical Location
+https://en.wikipedia.org/wiki/Sustainable_agriculture,sheep,Agricultural Product
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Food and Agriculture Organization,Organization
+https://en.wikipedia.org/wiki/Sustainable_agriculture,United Nations,Organization
+https://en.wikipedia.org/wiki/Sustainable_agriculture,cropland,Land Use
+https://en.wikipedia.org/wiki/Sustainable_agriculture,industrial development,Land Use
+https://en.wikipedia.org/wiki/Sustainable_agriculture,urban development,Land Use
+https://en.wikipedia.org/wiki/Sustainable_agriculture,reclamation of wetlands,Land Use
+https://en.wikipedia.org/wiki/Sustainable_agriculture,conversion of forest to cultivation,Land Use
+https://en.wikipedia.org/wiki/Sustainable_agriculture,loss of biodiversity,Environmental Issue
+https://en.wikipedia.org/wiki/Sustainable_agriculture,modern agriculture,Agricultural Practice
+https://en.wikipedia.org/wiki/Sustainable_agriculture,energy,Resource
+https://en.wikipedia.org/wiki/Sustainable_agriculture,energy prices,Economic Concept
+https://en.wikipedia.org/wiki/Sustainable_agriculture,food prices,Economic Concept
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Oil,Resource
+https://en.wikipedia.org/wiki/Sustainable_agriculture,agricultural chemicals,Chemical
+https://en.wikipedia.org/wiki/Sustainable_agriculture,International Energy Agency,Organization
+https://en.wikipedia.org/wiki/Sustainable_agriculture,non-renewable energy resources,Resource
+https://en.wikipedia.org/wiki/Sustainable_agriculture,fossil fuel resources,Resource
+https://en.wikipedia.org/wiki/Sustainable_agriculture,global food security,Concept
+https://en.wikipedia.org/wiki/Sustainable_agriculture,renewable energy,Resource
+https://en.wikipedia.org/wiki/Sustainable_agriculture,solar powered irrigation,Technology
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Pakistan,Location
+https://en.wikipedia.org/wiki/Sustainable_agriculture,environmental cost of transportation,Environmental Concept
+https://en.wikipedia.org/wiki/Sustainable_agriculture,local products,Product
+https://en.wikipedia.org/wiki/Sustainable_agriculture,rainfall,Natural Phenomenon
+https://en.wikipedia.org/wiki/Sustainable_agriculture,water source,Resource
+https://en.wikipedia.org/wiki/Sustainable_agriculture,water well drilling technology,Technology
+https://en.wikipedia.org/wiki/Sustainable_agriculture,submersible pumps,Technology
+https://en.wikipedia.org/wiki/Sustainable_agriculture,drip irrigation,Technology
+https://en.wikipedia.org/wiki/Sustainable_agriculture,low-pressure pivots,Technology
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Ogallala Aquifer,Geographical Feature
+https://en.wikipedia.org/wiki/Sustainable_agriculture,UC Davis Agricultural Sustainability Institute,Organization
+https://en.wikipedia.org/wiki/Sustainable_agriculture,drought-resistant farming systems,Agricultural Practice
+https://en.wikipedia.org/wiki/Sustainable_agriculture,sustainable water resource development,Environmental Concept
+https://en.wikipedia.org/wiki/Sustainable_agriculture,average annual flow of rivers,Hydrological Metric
+https://en.wikipedia.org/wiki/Sustainable_agriculture,gross water withdrawal,Environmental Concept
+https://en.wikipedia.org/wiki/Sustainable_agriculture,agricultural practices,Activity
+https://en.wikipedia.org/wiki/Sustainable_agriculture,69%,Percentage
+https://en.wikipedia.org/wiki/Sustainable_agriculture,world's fresh water,Natural Resource
+https://en.wikipedia.org/wiki/Sustainable_agriculture,wool,Material
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Wyoming,Location
+https://en.wikipedia.org/wiki/Sustainable_agriculture,United States,Location
+https://en.wikipedia.org/wiki/Sustainable_agriculture,environmental degradation,Environmental Issue
+https://en.wikipedia.org/wiki/Sustainable_agriculture,farming,Activity
+https://en.wikipedia.org/wiki/Sustainable_agriculture,crop output,Agricultural Product
+https://en.wikipedia.org/wiki/Sustainable_agriculture,food output,Product
+https://en.wikipedia.org/wiki/Sustainable_agriculture,rural economic development,Economic Concept
+https://en.wikipedia.org/wiki/Sustainable_agriculture,small-scale farming communities,Community Type
+https://en.wikipedia.org/wiki/Sustainable_agriculture,unrestricted markets,Economic Concept
+https://en.wikipedia.org/wiki/Sustainable_agriculture,food production,Activity
+https://en.wikipedia.org/wiki/Sustainable_agriculture,human right,Legal Concept
+https://en.wikipedia.org/wiki/Sustainable_agriculture,rural poverty reduction,Economic Concept
+https://en.wikipedia.org/wiki/Sustainable_agriculture,sustainable economic growth,Economic Concept
+https://en.wikipedia.org/wiki/Sustainable_agriculture,poorest farmers,Demographic Group
+https://en.wikipedia.org/wiki/Sustainable_agriculture,economy-wide development,Economic Concept
+https://en.wikipedia.org/wiki/Sustainable_agriculture,stabilization,Economic Concept
+https://en.wikipedia.org/wiki/Sustainable_agriculture,2007,Date
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Organic Agriculture,Agricultural Practice
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Food Security,Economic/Social Concept
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Africa,Location
+https://en.wikipedia.org/wiki/Sustainable_agriculture,land usage,Environmental Concept
+https://en.wikipedia.org/wiki/Sustainable_agriculture,environmental impacts,Environmental Issue
+https://en.wikipedia.org/wiki/Sustainable_agriculture,developing nations,Location
+https://en.wikipedia.org/wiki/Sustainable_agriculture,social scientist,Profession
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Charles Kellogg,Person
+https://en.wikipedia.org/wiki/Sustainable_agriculture,exploited people,Demographic Group
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Genetically Modified Organisms,Technology
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Uganda,Location
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Banana Bacterial Wilt,Disease
+https://en.wikipedia.org/wiki/Sustainable_agriculture,National Biotechnology and Biosafety bill,Policy
+https://en.wikipedia.org/wiki/Sustainable_agriculture,National Banana Research Program,Organization
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Nepal,Location
+https://en.wikipedia.org/wiki/Sustainable_agriculture,greenhouses,Technology
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Desalination,Technology
+https://en.wikipedia.org/wiki/Sustainable_agriculture,China,Location
+https://en.wikipedia.org/wiki/Sustainable_agriculture,women farm operators,Demographic
+https://en.wikipedia.org/wiki/Sustainable_agriculture,conventional agriculture,Field of Activity
+https://en.wikipedia.org/wiki/Sustainable_agriculture,World War I,Event
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Great Depression,Event
+https://en.wikipedia.org/wiki/Sustainable_agriculture,World War II,Event
+https://en.wikipedia.org/wiki/Sustainable_agriculture,COVID-19 pandemic,Event
+https://en.wikipedia.org/wiki/Sustainable_agriculture,poor people,GroupOfPeople
+https://en.wikipedia.org/wiki/Sustainable_agriculture,accounting systems,System
+https://en.wikipedia.org/wiki/Sustainable_agriculture,externalities,EconomicConcept
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Netting,Person
+https://en.wikipedia.org/wiki/Sustainable_agriculture,sustainability,Concept
+https://en.wikipedia.org/wiki/Sustainable_agriculture,smallholder systems,AgriculturalSystem
+https://en.wikipedia.org/wiki/Sustainable_agriculture,sustainable land management,EnvironmentalPractice
+https://en.wikipedia.org/wiki/Sustainable_agriculture,The Economics of Ecosystems and Biodiversity,Study
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Economics of Land Degradation Initiative,Initiative
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Triple bottom line frameworks,Framework
+https://en.wikipedia.org/wiki/Sustainable_agriculture,equity,SocialConcept
+https://en.wikipedia.org/wiki/Sustainable_agriculture,quality of life,SocialConcept
+https://en.wikipedia.org/wiki/Sustainable_agriculture,2025,Year
+https://en.wikipedia.org/wiki/Sustainable_agriculture,hunger,SocialIssue
+https://en.wikipedia.org/wiki/Sustainable_agriculture,humanitarian funds,FinancialResource
+https://en.wikipedia.org/wiki/Sustainable_agriculture,social pillar,Concept
+https://en.wikipedia.org/wiki/Sustainable_agriculture,environmental pillar,Concept
+https://en.wikipedia.org/wiki/Sustainable_agriculture,economic pillar,Concept
+https://en.wikipedia.org/wiki/Sustainable_agriculture,cultural shifts,SocialBarrier
+https://en.wikipedia.org/wiki/Sustainable_agriculture,collaboration,SocialFactor
+https://en.wikipedia.org/wiki/Sustainable_agriculture,incentives,PolicyTool
+https://en.wikipedia.org/wiki/Sustainable_agriculture,new legislation,PolicyTool
+https://en.wikipedia.org/wiki/Sustainable_agriculture,behavioural changes,SocialFactor
+https://en.wikipedia.org/wiki/Sustainable_agriculture,consumers,SocialGroup
+https://en.wikipedia.org/wiki/Sustainable_agriculture,cooperation,SocialFactor
+https://en.wikipedia.org/wiki/Sustainable_agriculture,competition,EconomicFactor
+https://en.wikipedia.org/wiki/Sustainable_agriculture,profitability,EconomicFactor
+https://en.wikipedia.org/wiki/Sustainable_agriculture,public policy,PolicyTool
+https://en.wikipedia.org/wiki/Sustainable_agriculture,advertisements,PolicyTool
+https://en.wikipedia.org/wiki/Sustainable_agriculture,laws,PolicyTool
+https://en.wikipedia.org/wiki/Sustainable_agriculture,pesticides,ChemicalAgent
+https://en.wikipedia.org/wiki/Sustainable_agriculture,natural ecosystem,EnvironmentalConcept
+https://en.wikipedia.org/wiki/Sustainable_agriculture,production costs,EconomicFactor
+https://en.wikipedia.org/wiki/Sustainable_agriculture,green pesticides,Chemical
+https://en.wikipedia.org/wiki/Sustainable_agriculture,topography,EnvironmentalFactor
+https://en.wikipedia.org/wiki/Sustainable_agriculture,nutrient loss,EnvironmentalFactor
+https://en.wikipedia.org/wiki/Sustainable_agriculture,beneficial microorganisms,BiologicalEntity
+https://en.wikipedia.org/wiki/Sustainable_agriculture,biodiversity loss,EnvironmentalImpact
+https://en.wikipedia.org/wiki/Sustainable_agriculture,disrupted ecosystems,EnvironmentalImpact
+https://en.wikipedia.org/wiki/Sustainable_agriculture,poor water quality,EnvironmentalImpact
+https://en.wikipedia.org/wiki/Sustainable_agriculture,sustainable agricultural practices,AgriculturalPractice
+https://en.wikipedia.org/wiki/Sustainable_agriculture,financial return,EconomicFactor
+https://en.wikipedia.org/wiki/Sustainable_agriculture,financial incentives,EconomicFactor
+https://en.wikipedia.org/wiki/Sustainable_agriculture,capital investments,EconomicFactor
+https://en.wikipedia.org/wiki/Sustainable_agriculture,human capital,EconomicFactor
+https://en.wikipedia.org/wiki/Sustainable_agriculture,material capital,EconomicFactor
+https://en.wikipedia.org/wiki/Sustainable_agriculture,training,Activity
+https://en.wikipedia.org/wiki/Sustainable_agriculture,technology,Product
+https://en.wikipedia.org/wiki/Sustainable_agriculture,products,Product
+https://en.wikipedia.org/wiki/Sustainable_agriculture,mass-produce,AgriculturalPractice
+https://en.wikipedia.org/wiki/Sustainable_agriculture,low production capacity,AgriculturalPractice
+https://en.wikipedia.org/wiki/Sustainable_agriculture,James Howard Kunstler,Person
+https://en.wikipedia.org/wiki/Sustainable_agriculture,local farming,Method
+https://en.wikipedia.org/wiki/Sustainable_agriculture,community gardens,Method
+https://en.wikipedia.org/wiki/Sustainable_agriculture,local produce,Product
+https://en.wikipedia.org/wiki/Sustainable_agriculture,agricultural education,Concept
+https://en.wikipedia.org/wiki/Sustainable_agriculture,freshly grown produce,Product
+https://en.wikipedia.org/wiki/Sustainable_agriculture,consumer demand,Concept
+https://en.wikipedia.org/wiki/Sustainable_agriculture,steady state economy,Concept
+https://en.wikipedia.org/wiki/Sustainable_agriculture,reduced energy usage,Concept
+https://en.wikipedia.org/wiki/Sustainable_agriculture,consumer packaged goods,Product
+https://en.wikipedia.org/wiki/Sustainable_agriculture,local purchasing,Method
+https://en.wikipedia.org/wiki/Sustainable_agriculture,short food supply chains,Concept
+https://en.wikipedia.org/wiki/Sustainable_agriculture,processed foods,Product
+https://en.wikipedia.org/wiki/Sustainable_agriculture,home gardens,Method
+https://en.wikipedia.org/wiki/Sustainable_agriculture,ecocentric approach,Approach
+https://en.wikipedia.org/wiki/Sustainable_agriculture,technocentric approach,Approach
+https://en.wikipedia.org/wiki/Sustainable_agriculture,organic farming,Method
+https://en.wikipedia.org/wiki/Sustainable_agriculture,biodynamic farming,Method
+https://en.wikipedia.org/wiki/Sustainable_agriculture,consumption patterns,Concept
+https://en.wikipedia.org/wiki/Sustainable_agriculture,resource allocation,Concept
+https://en.wikipedia.org/wiki/Sustainable_agriculture,biotechnology,Method
+https://en.wikipedia.org/wiki/Sustainable_agriculture,conservation-oriented farming systems,Method
+https://en.wikipedia.org/wiki/Sustainable_agriculture,multifunctional agriculture,Approach
+https://en.wikipedia.org/wiki/Sustainable_agriculture,renewable resource management,Function
+https://en.wikipedia.org/wiki/Sustainable_agriculture,landscape conservation,Function
+https://en.wikipedia.org/wiki/Sustainable_agriculture,ecosystem service-centered approach,Concept
+https://en.wikipedia.org/wiki/Sustainable_agriculture,pollination,Ecosystem Service
+https://en.wikipedia.org/wiki/Sustainable_agriculture,soil formation,Ecosystem Service
+https://en.wikipedia.org/wiki/Sustainable_agriculture,nutrient cycling,Ecosystem Service
+https://en.wikipedia.org/wiki/Sustainable_agriculture,polyculture,Agricultural Practice
+https://en.wikipedia.org/wiki/Sustainable_agriculture,perennial crops,Plant Type
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Nitrogen fixation,Biological Process
+https://en.wikipedia.org/wiki/Sustainable_agriculture,legumes,Plant Type
+https://en.wikipedia.org/wiki/Sustainable_agriculture,ammonium,Chemical
+https://en.wikipedia.org/wiki/Sustainable_agriculture,nitrate,Chemical
+https://en.wikipedia.org/wiki/Sustainable_agriculture,weed management,Agricultural Practice
+https://en.wikipedia.org/wiki/Sustainable_agriculture,herbicide-resistant weeds,Problem
+https://en.wikipedia.org/wiki/Sustainable_agriculture,animal husbandry,Agricultural Practice
+https://en.wikipedia.org/wiki/Sustainable_agriculture,grazing management,Agricultural Practice
+https://en.wikipedia.org/wiki/Sustainable_agriculture,paddocks,Agricultural Infrastructure
+https://en.wikipedia.org/wiki/Sustainable_agriculture,stock density,Agricultural Metric
+https://en.wikipedia.org/wiki/Sustainable_agriculture,integrated wheat-fish farming,Agricultural Practice
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Egypt,Location
+https://en.wikipedia.org/wiki/Sustainable_agriculture,rice-fish culture,Agricultural Practice
+https://en.wikipedia.org/wiki/Sustainable_agriculture,intensification,Agricultural Practice
+https://en.wikipedia.org/wiki/Sustainable_agriculture,sustainable intensification,Agricultural Practice
+https://en.wikipedia.org/wiki/Sustainable_agriculture,food security,Socioeconomic Concept
+https://en.wikipedia.org/wiki/Sustainable_agriculture,human population growth,Demographic Concept
+https://en.wikipedia.org/wiki/Sustainable_agriculture,non-renewable inputs,Resource Type
+https://en.wikipedia.org/wiki/Sustainable_agriculture,irrigated rice production system,Agricultural Practice
+https://en.wikipedia.org/wiki/Sustainable_agriculture,east Asia,Location
+https://en.wikipedia.org/wiki/Sustainable_agriculture,biological control,Ecosystem Service
+https://en.wikipedia.org/wiki/Sustainable_agriculture,nectar plants,Plant Type
+https://en.wikipedia.org/wiki/Sustainable_agriculture,insecticides,Chemical
+https://en.wikipedia.org/wiki/Sustainable_agriculture,vertical farming,Agricultural Practice
+https://en.wikipedia.org/wiki/Sustainable_agriculture,drought resistant crops,Crop Type
+https://en.wikipedia.org/wiki/Sustainable_agriculture,water shortage,Environmental Issue
+https://en.wikipedia.org/wiki/Sustainable_agriculture,genetically modified,Biotechnological Process
+https://en.wikipedia.org/wiki/Sustainable_agriculture,soil amendments,Agricultural Practice
+https://en.wikipedia.org/wiki/Sustainable_agriculture,compost,Soil Amendment
+https://en.wikipedia.org/wiki/Sustainable_agriculture,yard and kitchen waste,Waste Type
+https://en.wikipedia.org/wiki/Sustainable_agriculture,soil tillage,Agricultural Practice
+https://en.wikipedia.org/wiki/Sustainable_agriculture,plant residue,Agricultural Byproduct
+https://en.wikipedia.org/wiki/Sustainable_agriculture,harvesting,Agricultural Practice
+https://en.wikipedia.org/wiki/Sustainable_agriculture,soil water evaporation,Physical Process
+https://en.wikipedia.org/wiki/Sustainable_agriculture,crop residues,Agricultural Byproduct
+https://en.wikipedia.org/wiki/Sustainable_agriculture,wind effects,Environmental Factor
+https://en.wikipedia.org/wiki/Sustainable_agriculture,microbial inoculates,Microorganism
+https://en.wikipedia.org/wiki/Sustainable_agriculture,phosphate-solubilizing microorganisms,Microorganism
+https://en.wikipedia.org/wiki/Sustainable_agriculture,PSMs,Microorganism
+https://en.wikipedia.org/wiki/Sustainable_agriculture,transpiration,Biological Process
+https://en.wikipedia.org/wiki/Sustainable_agriculture,evaporation,Physical Process
+https://en.wikipedia.org/wiki/Sustainable_agriculture,organic acid production,Process
+https://en.wikipedia.org/wiki/Sustainable_agriculture,ion exchange reactions,Process
+https://en.wikipedia.org/wiki/Sustainable_agriculture,shoot height,Plant Trait
+https://en.wikipedia.org/wiki/Sustainable_agriculture,dry biomass,Plant Trait
+https://en.wikipedia.org/wiki/Sustainable_agriculture,grain yield,Plant Trait
+https://en.wikipedia.org/wiki/Sustainable_agriculture,mycorrhizae,Fungus
+https://en.wikipedia.org/wiki/Sustainable_agriculture,mutualistic symbiotic association,Biological Interaction
+https://en.wikipedia.org/wiki/Sustainable_agriculture,fungi,Organism
+https://en.wikipedia.org/wiki/Sustainable_agriculture,soil steaming,Soil Treatment
+https://en.wikipedia.org/wiki/Sustainable_agriculture,soil sterilization,Soil Treatment
+https://en.wikipedia.org/wiki/Sustainable_agriculture,solarizing,Soil Treatment
+https://en.wikipedia.org/wiki/Sustainable_agriculture,biofumigants,Plant Function
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Brassicaceae,Plant Family
+https://en.wikipedia.org/wiki/Sustainable_agriculture,methyl isothiocyanates,Chemical Compound
+https://en.wikipedia.org/wiki/Sustainable_agriculture,relocation of croplands,Agricultural Practice
+https://en.wikipedia.org/wiki/Sustainable_agriculture,ecosystems,Environment
+https://en.wikipedia.org/wiki/Sustainable_agriculture,regenerate,Ecological Process
+https://en.wikipedia.org/wiki/Sustainable_agriculture,carbon footprint,Environmental Impact
+https://en.wikipedia.org/wiki/Sustainable_agriculture,biodiversity footprint,Environmental Impact
+https://en.wikipedia.org/wiki/Sustainable_agriculture,irrigation water footprint,Environmental Impact
+https://en.wikipedia.org/wiki/Sustainable_agriculture,cover crops,Plant Function
+https://en.wikipedia.org/wiki/Sustainable_agriculture,topsoil,Soil Layer
+https://en.wikipedia.org/wiki/Sustainable_agriculture,pest pressure,Pest Impact
+https://en.wikipedia.org/wiki/Sustainable_agriculture,weed control,Agricultural Practice
+https://en.wikipedia.org/wiki/Sustainable_agriculture,disease build up,Disease Process
+https://en.wikipedia.org/wiki/Sustainable_agriculture,diversity of crops,Agricultural Practice
+https://en.wikipedia.org/wiki/Sustainable_agriculture,genetic resources,Biological Resource
+https://en.wikipedia.org/wiki/Sustainable_agriculture,monoculture,Agricultural Practice
+https://en.wikipedia.org/wiki/Sustainable_agriculture,tillage,Agricultural Practice
+https://en.wikipedia.org/wiki/Sustainable_agriculture,water quality,Environmental Indicator
+https://en.wikipedia.org/wiki/Sustainable_agriculture,soil organic matter,Soil Property
+https://en.wikipedia.org/wiki/Sustainable_agriculture,research programs,Research Activity
+https://en.wikipedia.org/wiki/Sustainable_agriculture,perennial substitutes,Research Goal
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Thinopyrum intermedium,Plant Species
+https://en.wikipedia.org/wiki/Sustainable_agriculture,wild grass,Plant Type
+https://en.wikipedia.org/wiki/Sustainable_agriculture,hybrids,Biological Concept
+https://en.wikipedia.org/wiki/Sustainable_agriculture,chemicals,Material
+https://en.wikipedia.org/wiki/Sustainable_agriculture,landscape scale,Spatial Scale
+https://en.wikipedia.org/wiki/Sustainable_agriculture,biodiversity conservation,Environmental Goal
+https://en.wikipedia.org/wiki/Sustainable_agriculture,agricultural production,Economic Activity
+https://en.wikipedia.org/wiki/Sustainable_agriculture,land sharing,Landscape Management Strategy
+https://en.wikipedia.org/wiki/Sustainable_agriculture,tropical forest,Ecosystem
+https://en.wikipedia.org/wiki/Sustainable_agriculture,rural livelihoods,Socioeconomic Concept
+https://en.wikipedia.org/wiki/Sustainable_agriculture,land blending strategy,Landscape Management Strategy
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Land sharing,Strategy
+https://en.wikipedia.org/wiki/Sustainable_agriculture,wildlife-friendly agriculture,Strategy
+https://en.wikipedia.org/wiki/Sustainable_agriculture,land blending,Strategy
+https://en.wikipedia.org/wiki/Sustainable_agriculture,mixed strategy,Term
+https://en.wikipedia.org/wiki/Sustainable_agriculture,agroecological practices,Practice
+https://en.wikipedia.org/wiki/Sustainable_agriculture,mixed crop-livestock systems,Practice
+https://en.wikipedia.org/wiki/Sustainable_agriculture,biological diversity,Goal
+https://en.wikipedia.org/wiki/Sustainable_agriculture,synthetic pesticides,Substance
+https://en.wikipedia.org/wiki/Sustainable_agriculture,antibiotics,Substance
+https://en.wikipedia.org/wiki/Sustainable_agriculture,synthetic fertilizers,Substance
+https://en.wikipedia.org/wiki/Sustainable_agriculture,growth hormones,Substance
+https://en.wikipedia.org/wiki/Sustainable_agriculture,US,Location
+https://en.wikipedia.org/wiki/Sustainable_agriculture,organic products,Product
+https://en.wikipedia.org/wiki/Sustainable_agriculture,USA,Country
+https://en.wikipedia.org/wiki/Sustainable_agriculture,$52.5 billion,MonetaryValue
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Americans,PopulationGroup
+https://en.wikipedia.org/wiki/Sustainable_agriculture,carbon dioxide emissions,EnvironmentalFactor
+https://en.wikipedia.org/wiki/Sustainable_agriculture,land-use change,EnvironmentalProcess
+https://en.wikipedia.org/wiki/Sustainable_agriculture,forestry,Industry
+https://en.wikipedia.org/wiki/Sustainable_agriculture,3–4 GtCO2 per year,EmissionValue
+https://en.wikipedia.org/wiki/Sustainable_agriculture,anthropogenic CO2 emissions,EnvironmentalFactor
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Ecological farming,AgriculturalMethod
+https://en.wikipedia.org/wiki/Sustainable_agriculture,organic,AgriculturalMethod
+https://en.wikipedia.org/wiki/Sustainable_agriculture,water infiltration,EnvironmentalProcess
+https://en.wikipedia.org/wiki/Sustainable_agriculture,humus,SoilComponent
+https://en.wikipedia.org/wiki/Sustainable_agriculture,multispecies cover crops,AgriculturalMethod
+https://en.wikipedia.org/wiki/Sustainable_agriculture,strip cropping,AgriculturalMethod
+https://en.wikipedia.org/wiki/Sustainable_agriculture,terrace cultivation,AgriculturalMethod
+https://en.wikipedia.org/wiki/Sustainable_agriculture,shelter belts,AgriculturalMethod
+https://en.wikipedia.org/wiki/Sustainable_agriculture,pasture cropping,AgriculturalMethod
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Crop genetic diversity,AgriculturalMethod
+https://en.wikipedia.org/wiki/Sustainable_agriculture,monoculture crops,AgriculturalMethod
+https://en.wikipedia.org/wiki/Sustainable_agriculture,changing climate,EnvironmentalFactor
+https://en.wikipedia.org/wiki/Sustainable_agriculture,biodigestors,Technology
+https://en.wikipedia.org/wiki/Sustainable_agriculture,organic waste,WasteType
+https://en.wikipedia.org/wiki/Sustainable_agriculture,combustible gas,EnergySource
+https://en.wikipedia.org/wiki/Sustainable_agriculture,industrial fertilizers,AgriculturalInput
+https://en.wikipedia.org/wiki/Sustainable_agriculture,aquaculture integration,AgriculturalMethod
+https://en.wikipedia.org/wiki/Sustainable_agriculture,fish farming,AgriculturalMethod
+https://en.wikipedia.org/wiki/Sustainable_agriculture,agricultural farming,Agricultural Practice
+https://en.wikipedia.org/wiki/Sustainable_agriculture,wastes from animals and crops,Waste Management
+https://en.wikipedia.org/wiki/Sustainable_agriculture,fish farms,Aquaculture
+https://en.wikipedia.org/wiki/Sustainable_agriculture,mud from the fish ponds,Fertilizer
+https://en.wikipedia.org/wiki/Sustainable_agriculture,organic fertilizers,Fertilizer
+https://en.wikipedia.org/wiki/Sustainable_agriculture,animal and green manure,Fertilizer
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Precision Agriculture,Agricultural Practice
+https://en.wikipedia.org/wiki/Sustainable_agriculture,efficient removal of pests,Pest Control
+https://en.wikipedia.org/wiki/Sustainable_agriculture,non-chemical techniques,Pest Control Method
+https://en.wikipedia.org/wiki/Sustainable_agriculture,tilling,Soil Management
+https://en.wikipedia.org/wiki/Sustainable_agriculture,false seedbed tiller,Agricultural Equipment
+https://en.wikipedia.org/wiki/Sustainable_agriculture,new weeds,Weed
+https://en.wikipedia.org/wiki/Sustainable_agriculture,soil disturbance,Soil Disturbance
+https://en.wikipedia.org/wiki/Sustainable_agriculture,contour farming,Agricultural Practice
+https://en.wikipedia.org/wiki/Sustainable_agriculture,productive food system,Food System
+https://en.wikipedia.org/wiki/Sustainable_agriculture,sustainable,Sustainability Goal
+https://en.wikipedia.org/wiki/Sustainable_agriculture,regenerative,Sustainability Goal
+https://en.wikipedia.org/wiki/Sustainable_agriculture,food miles factor,Environmental Impact
+https://en.wikipedia.org/wiki/Sustainable_agriculture,damage to the biosphere,Environmental Impact
+https://en.wikipedia.org/wiki/Sustainable_agriculture,combustion engine emissions,Pollution Source
+https://en.wikipedia.org/wiki/Sustainable_agriculture,food transportation,Food Transportation
+https://en.wikipedia.org/wiki/Sustainable_agriculture,design of the ecological farm,Farm Design
+https://en.wikipedia.org/wiki/Sustainable_agriculture,local climate,Environmental Factor
+https://en.wikipedia.org/wiki/Sustainable_agriculture,soil's physical properties,Soil Property
+https://en.wikipedia.org/wiki/Sustainable_agriculture,budget for beneficial soil supplements,Budget
+https://en.wikipedia.org/wiki/Sustainable_agriculture,manpower,Labor
+https://en.wikipedia.org/wiki/Sustainable_agriculture,available automatons,Automation
+https://en.wikipedia.org/wiki/Sustainable_agriculture,long-term water management,Water Management
+https://en.wikipedia.org/wiki/Sustainable_agriculture,conserve and increase water availability,Resource Conservation
+https://en.wikipedia.org/wiki/Sustainable_agriculture,maintain fertility,Soil Fertility
+https://en.wikipedia.org/wiki/Sustainable_agriculture,slash-and-burn,Agricultural Practice
+https://en.wikipedia.org/wiki/Sustainable_agriculture,slash-and-char,Agricultural Practice
+https://en.wikipedia.org/wiki/Sustainable_agriculture,shifting cultivation,Agricultural Practice
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Amazon,Location
+https://en.wikipedia.org/wiki/Sustainable_agriculture,rice paddies,Agricultural Infrastructure
+https://en.wikipedia.org/wiki/Sustainable_agriculture,freshwater fish,Organism
+https://en.wikipedia.org/wiki/Sustainable_agriculture,raised field agriculture,Agricultural Practice
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Altiplano,Location
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Bolivia,Location
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Peru,Location
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Waru Waru,Agricultural Infrastructure
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Amazon Basin,Location
+https://en.wikipedia.org/wiki/Sustainable_agriculture,agro forestry,Agricultural Practice
+https://en.wikipedia.org/wiki/Sustainable_agriculture,water harvesting,Agricultural Practice
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Ethiopia,Location
+https://en.wikipedia.org/wiki/Sustainable_agriculture,GDP,Economic Indicator
+https://en.wikipedia.org/wiki/Sustainable_agriculture,droughts,Environmental Issue
+https://en.wikipedia.org/wiki/Sustainable_agriculture,dry periods,Environmental Issue
+https://en.wikipedia.org/wiki/Sustainable_agriculture,rain water harvesting,Agricultural Practice
+https://en.wikipedia.org/wiki/Sustainable_agriculture,roof tops,Infrastructure
+https://en.wikipedia.org/wiki/Sustainable_agriculture,rainwater harvesting,Agricultural Practice
+https://en.wikipedia.org/wiki/Sustainable_agriculture,runoff irrigation,Agricultural Practice
+https://en.wikipedia.org/wiki/Sustainable_agriculture,flood spreading,Agricultural Practice
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Native Americans,Ethnic Group
+https://en.wikipedia.org/wiki/Sustainable_agriculture,subsistence farming,Agricultural Practice
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Native American farming practices,Agricultural Practice
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Intercropping,Agricultural Practice
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Three Sisters Garden,Agricultural Technique
+https://en.wikipedia.org/wiki/Sustainable_agriculture,beans,Crop
+https://en.wikipedia.org/wiki/Sustainable_agriculture,squash,Crop
+https://en.wikipedia.org/wiki/Sustainable_agriculture,traditional ecological knowledge,Knowledge System
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Anishinaabe,Indigenous Group
+https://en.wikipedia.org/wiki/Sustainable_agriculture,the Honorable Harvest,Cultural Practice
+https://en.wikipedia.org/wiki/Sustainable_agriculture,controlled burns,Practice
+https://en.wikipedia.org/wiki/Sustainable_agriculture,silviculture,Practice
+https://en.wikipedia.org/wiki/Sustainable_agriculture,ash,Material
+https://en.wikipedia.org/wiki/Sustainable_agriculture,forest,Ecosystem
+https://en.wikipedia.org/wiki/Sustainable_agriculture,wildlife populations,Biological Population
+https://en.wikipedia.org/wiki/Sustainable_agriculture,natural fertilizer,Material
+https://en.wikipedia.org/wiki/Sustainable_agriculture,trees,Plant
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Regenerative agriculture,Practice
+https://en.wikipedia.org/wiki/Sustainable_agriculture,topsoil regeneration,Process
+https://en.wikipedia.org/wiki/Sustainable_agriculture,water cycle,Natural Process
+https://en.wikipedia.org/wiki/Sustainable_agriculture,biosequestration,Process
+https://en.wikipedia.org/wiki/Sustainable_agriculture,resilience to climate change,Environmental Concept
+https://en.wikipedia.org/wiki/Sustainable_agriculture,farm soil,Material
+https://en.wikipedia.org/wiki/Sustainable_agriculture,farm waste,Material
+https://en.wikipedia.org/wiki/Sustainable_agriculture,composted material,Material
+https://en.wikipedia.org/wiki/Sustainable_agriculture,whole-systems thinking,Methodology
+https://en.wikipedia.org/wiki/Sustainable_agriculture,town planning,Field
+https://en.wikipedia.org/wiki/Sustainable_agriculture,rewilding,Practice
+https://en.wikipedia.org/wiki/Sustainable_agriculture,community resilience,Social Concept
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Bill Mollison,Person
+https://en.wikipedia.org/wiki/Sustainable_agriculture,David Holmgren,Person
+https://en.wikipedia.org/wiki/Sustainable_agriculture,1978,Date
+https://en.wikipedia.org/wiki/Sustainable_agriculture,no-dig gardening,Practice
+https://en.wikipedia.org/wiki/Sustainable_agriculture,permanent agriculture,Practice
+https://en.wikipedia.org/wiki/Sustainable_agriculture,1970s,Date
+https://en.wikipedia.org/wiki/Sustainable_agriculture,1980s,Date
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Permaculture One,Event
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Permaculture Design Course,Program
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Southern Australia,Location
+https://en.wikipedia.org/wiki/Sustainable_agriculture,appropriate technology,Concept
+https://en.wikipedia.org/wiki/Sustainable_agriculture,intentional community design,Concept
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Mollison and Holmgren's three foundational ethics,Concept
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Holmgren's twelve design principles,Concept
+https://en.wikipedia.org/wiki/Sustainable_agriculture,companion planting,Practice
+https://en.wikipedia.org/wiki/Sustainable_agriculture,herb spiral,Design
+https://en.wikipedia.org/wiki/Sustainable_agriculture,meta-analysis,Study
+https://en.wikipedia.org/wiki/Sustainable_agriculture,two-crop systems,Agricultural System
+https://en.wikipedia.org/wiki/Sustainable_agriculture,cover crop,Crop
+https://en.wikipedia.org/wiki/Sustainable_agriculture,perennial crop varieties,Crop
+https://en.wikipedia.org/wiki/Sustainable_agriculture,sorghum,Crop
+https://en.wikipedia.org/wiki/Sustainable_agriculture,barley,Crop
+https://en.wikipedia.org/wiki/Sustainable_agriculture,sunflowers,Crop
+https://en.wikipedia.org/wiki/Sustainable_agriculture,leguminous cover crop,Crop
+https://en.wikipedia.org/wiki/Sustainable_agriculture,alfalfa,Crop
+https://en.wikipedia.org/wiki/Sustainable_agriculture,rooftop gardens,Urban Agriculture
+https://en.wikipedia.org/wiki/Sustainable_agriculture,garden sharing,Urban Agriculture
+https://en.wikipedia.org/wiki/Sustainable_agriculture,organopónicos,Urban Agriculture
+https://en.wikipedia.org/wiki/Sustainable_agriculture,urban agriculture,Concept
+https://en.wikipedia.org/wiki/Sustainable_agriculture,guerrilla gardening,Practice
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Hydroponics,Practice
+https://en.wikipedia.org/wiki/Sustainable_agriculture,dormant medium,Concept
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Voluntary Sustainability Standards (VSS),Standard
+https://en.wikipedia.org/wiki/Sustainable_agriculture,non-governmental organizations (NGOs),Organization
+https://en.wikipedia.org/wiki/Sustainable_agriculture,ITC standards map,Standard
+https://en.wikipedia.org/wiki/Sustainable_agriculture,agricultural products,Product
+https://en.wikipedia.org/wiki/Sustainable_agriculture,tea,Product
+https://en.wikipedia.org/wiki/Sustainable_agriculture,bananas,Product
+https://en.wikipedia.org/wiki/Sustainable_agriculture,cocoa,Product
+https://en.wikipedia.org/wiki/Sustainable_agriculture,timber,Product
+https://en.wikipedia.org/wiki/Sustainable_agriculture,cotton,Product
+https://en.wikipedia.org/wiki/Sustainable_agriculture,organic agri-foods,Product
+https://en.wikipedia.org/wiki/Sustainable_agriculture,organic label,Certification
+https://en.wikipedia.org/wiki/Sustainable_agriculture,organic system plan,Plan
+https://en.wikipedia.org/wiki/Sustainable_agriculture,certification,Process
+https://en.wikipedia.org/wiki/Sustainable_agriculture,approval sticker,Artifact
+https://en.wikipedia.org/wiki/Sustainable_agriculture,sustainable certification systems,Concept
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Commission on Sustainable Agriculture and Climate Change,Organization
+https://en.wikipedia.org/wiki/Sustainable_agriculture,weather variability,Phenomenon
+https://en.wikipedia.org/wiki/Sustainable_agriculture,agricultural yields,EconomicIndicator
+https://en.wikipedia.org/wiki/Sustainable_agriculture,resilience,Concept
+https://en.wikipedia.org/wiki/Sustainable_agriculture,investments,EconomicActivity
+https://en.wikipedia.org/wiki/Sustainable_agriculture,research and development budgets,EconomicActivity
+https://en.wikipedia.org/wiki/Sustainable_agriculture,land rehabilitation,Process
+https://en.wikipedia.org/wiki/Sustainable_agriculture,economic incentives,PolicyTool
+https://en.wikipedia.org/wiki/Sustainable_agriculture,infrastructure improvement,Process
+https://en.wikipedia.org/wiki/Sustainable_agriculture,2021 United Nations Climate Change Conference,Event
+https://en.wikipedia.org/wiki/Sustainable_agriculture,45 countries,GeopoliticalEntity
+https://en.wikipedia.org/wiki/Sustainable_agriculture,4 billion dollars,MonetaryValue
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Slow Food,Organization
+https://en.wikipedia.org/wiki/Sustainable_agriculture,technological solutions,Concept
+https://en.wikipedia.org/wiki/Sustainable_agriculture,reforestation,Process
+https://en.wikipedia.org/wiki/Sustainable_agriculture,holistic agroecology,Concept
+https://en.wikipedia.org/wiki/Sustainable_agriculture,natural boundaries,Concept
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Summit,Event
+https://en.wikipedia.org/wiki/Sustainable_agriculture,CO2 emissions,Environmental Factor
+https://en.wikipedia.org/wiki/Sustainable_agriculture,carbon neutral,Environmental Goal
+https://en.wikipedia.org/wiki/Sustainable_agriculture,coal,Energy Source
+https://en.wikipedia.org/wiki/Sustainable_agriculture,methane emissions,Environmental Factor
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Climate Action Tracker,Organization
+https://en.wikipedia.org/wiki/Sustainable_agriculture,2.7 °C temperature increase,Climate Metric
+https://en.wikipedia.org/wiki/Sustainable_agriculture,European Union,Organization
+https://en.wikipedia.org/wiki/Sustainable_agriculture,From Farm to Fork,Program
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Frans Timmermans,Person
+https://en.wikipedia.org/wiki/Sustainable_agriculture,European Commission,Organization
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Green Deal,Policy Initiative
+https://en.wikipedia.org/wiki/Sustainable_agriculture,food systems,System
+https://en.wikipedia.org/wiki/Sustainable_agriculture,EU,Organization
+https://en.wikipedia.org/wiki/Sustainable_agriculture,New Deal,Policy Initiative
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Agriculture Adjustment Act of 1933,Legislation
+https://en.wikipedia.org/wiki/Sustainable_agriculture,supply management regime,Economic Policy
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Cooperative Extension Service,Organization
+https://en.wikipedia.org/wiki/Sustainable_agriculture,land-grant universities,Organization
+https://en.wikipedia.org/wiki/Sustainable_agriculture,local communities,Organization
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Agricultural Act of 1954,Policy
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Food and Agricultural Act of 1965,Policy
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Agriculture and Consumer Protection Act of 1973,Policy
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Food Security Act of 1985,Policy
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Natural Resources Conservation Service,Organization
+https://en.wikipedia.org/wiki/Sustainable_agriculture,SARE,Program
+https://en.wikipedia.org/wiki/Sustainable_agriculture,China-UKSAIN,Program
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Green New Deal,Policy
+https://en.wikipedia.org/wiki/Sustainable_agriculture,centralized governance,Concept
+https://en.wikipedia.org/wiki/Sustainable_agriculture,farming community,Community
+https://en.wikipedia.org/wiki/Sustainable_agriculture,climate change mitigation,EnvironmentalGoal
+https://en.wikipedia.org/wiki/Sustainable_agriculture,landscape-scale ecological stewardship,EnvironmentalGoal
+https://en.wikipedia.org/wiki/Sustainable_agriculture,public infrastructure,Infrastructure
+https://en.wikipedia.org/wiki/Sustainable_agriculture,industrial food regime,System
+https://en.wikipedia.org/wiki/Sustainable_agriculture,agroecological skills,Skill
+https://en.wikipedia.org/wiki/Sustainable_agriculture,cooperatives,Organization
+https://en.wikipedia.org/wiki/Sustainable_agriculture,commons,Concept
+https://en.wikipedia.org/wiki/Sustainable_agriculture,sustainable farmers,Community
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Chinese government,Organization
+https://en.wikipedia.org/wiki/Sustainable_agriculture,meat consumption,Behavior
+https://en.wikipedia.org/wiki/Sustainable_agriculture,sustainable and healthy food system,System
+https://en.wikipedia.org/wiki/Sustainable_agriculture,National Basic Research Program,Program
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Program 973,Program
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Science and Technology Backyard,Program
+https://en.wikipedia.org/wiki/Sustainable_agriculture,STB,Program
+https://en.wikipedia.org/wiki/Sustainable_agriculture,small-scale farming,Practice
+https://en.wikipedia.org/wiki/Sustainable_agriculture,traditional practices,Practice
+https://en.wikipedia.org/wiki/Sustainable_agriculture,technology implementation,Practice
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Food and Land Use Coalition,Organization
+https://en.wikipedia.org/wiki/Sustainable_agriculture,FOLU,Organization
+https://en.wikipedia.org/wiki/Sustainable_agriculture,CEEW,Organization
+https://en.wikipedia.org/wiki/Sustainable_agriculture,"council for energy, environment and water",Organization
+https://en.wikipedia.org/wiki/Sustainable_agriculture,sustainable agriculture practices and systems,Practice
+https://en.wikipedia.org/wiki/Sustainable_agriculture,SAPSs,Practice
+https://en.wikipedia.org/wiki/Sustainable_agriculture,India,Location
+https://en.wikipedia.org/wiki/Sustainable_agriculture,policymakers,Role
+https://en.wikipedia.org/wiki/Sustainable_agriculture,administrators,Role
+https://en.wikipedia.org/wiki/Sustainable_agriculture,philanthropists,Role
+https://en.wikipedia.org/wiki/Sustainable_agriculture,SAPSS,Concept
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Sowgood foundation,Organization
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Pragati Chaswal,Person
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Delhi,Location
+https://en.wikipedia.org/wiki/Sustainable_agriculture,2012,Date
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Israeli Ministry of Agriculture,Organization
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Palestinian-Arab communities,Group
+https://en.wikipedia.org/wiki/Sustainable_agriculture,1907,Date
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Franklin H. King,Person
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Farmers of Forty Centuries,Work
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Australian,Nationality
+https://en.wikipedia.org/wiki/Sustainable_agriculture,agronomist,Title
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Gordon McClymont,Person
+https://en.wikipedia.org/wiki/Sustainable_agriculture,late 1980s,Date
+https://en.wikipedia.org/wiki/Sustainable_agriculture,International Society of Horticultural Science,Organization
+https://en.wikipedia.org/wiki/Sustainable_agriculture,International Horticultural Congress,Event
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Toronto,Location
+https://en.wikipedia.org/wiki/Sustainable_agriculture,2002,Date
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Seoul,Location
+https://en.wikipedia.org/wiki/Sustainable_agriculture,2006,Date
+https://en.wikipedia.org/wiki/Sustainable_agriculture,Thomas Malthus,Person
+https://en.wikipedia.org/wiki/Sustainable_agriculture,U.S.,Location
+https://en.wikipedia.org/wiki/Sustainable_agriculture,food insecurity,Disease
+https://en.wikipedia.org/wiki/Sustainable_agriculture,FAO,Organization
+https://en.wikipedia.org/wiki/Sustainable_agriculture,The State of the World's Biodiversity for Food and Agriculture,Document
+https://www.nature.com/articles/d41586-025-03353-5,Alzheimer’s disease,Disease
+https://www.nature.com/articles/d41586-025-03353-5,brain,Anatomy
+https://www.nature.com/articles/d41586-025-03353-5,ageing,Biological Process
+https://www.nature.com/articles/d41586-025-03353-5,men,Population Group
+https://www.nature.com/articles/d41586-025-03353-5,women,Population Group
+https://www.nature.com/articles/d41586-025-03353-5,Proceedings of the National Academy of Sciences,Journal
+https://www.nature.com/articles/d41586-025-03353-5,lithium supplement,Drug
+https://www.nature.com/articles/d41586-025-03353-5,memory loss,Symptom
+https://www.nature.com/articles/d41586-025-03353-5,mice,Organism
+https://www.nature.com/articles/d41586-025-03353-5,zombie cells,Cell Type
+https://www.nature.com/articles/d41586-025-03353-5,"Ravndal, A. et al.",Author
+https://www.nature.com/articles/d41586-025-03353-5,Nature,Journal
+https://www.nature.com/articles/d41586-025-03353-5,Nature+,Subscription Service
+https://www.nature.com/articles/d41586-025-03353-5,Nature Portfolio journals,Journal Collection
+https://www.nature.com/articles/d41586-025-03353-5,doi: https://doi.org/10.1038/d41586-025-03353-5,Identifier
+https://www.nature.com/articles/d41586-025-03353-5,RFK,Person
+https://www.nature.com/articles/d41586-025-03353-5,JD Vance,Person
+https://www.nature.com/articles/d41586-025-03353-5,mental fatigue,Condition
+https://www.nature.com/articles/d41586-025-03353-5,psychiatric conditions,Condition
+https://www.nature.com/articles/d41586-025-03353-5,Huntington’s,Disease
+https://www.nature.com/articles/d41586-025-03353-5,gene therapy,Treatment
+https://www.nature.com/articles/d41586-025-03353-5,iPEX,Method
+https://www.nature.com/articles/d41586-025-03353-5,micrometre-resolution deep spatial proteomics,Method
+https://www.nature.com/articles/d41586-025-03353-5,tissue expansion,Method
+https://www.nature.com/articles/d41586-025-03353-5,Nature Briefing,Publication
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,auditory task switching,Task
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,task preparation,Process
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,response-set overlap,Concept
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,cued auditory task switching,Task
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,pitch,Stimulus dimension
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,loudness,Stimulus dimension
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,simple tone,Stimulus
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,low,Semantic category
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,high,Semantic category
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,manual responses,Response type
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,vocal,Response modality
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Experiment 1A,Experiment
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Experiment 1B,Experiment
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,congruency effect,Effect
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,response-based crosstalk,Concept
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,task shielding,Concept
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,switch costs,Effect
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,cue-stimulus interval,Variable
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,CSI,Variable
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,preparation time,Variable
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Task-switching,Task
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Audition,Modality
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Stimulus dimensions,Concept
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,response times,Performance Measure
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,error rates,Performance Measure
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Meiran,Researcher
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Rogers & Monsell,Researcher
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Allport et al.,Researcher
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Koch et al.,Researcher
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,stimuli,Cognitive Property
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,responses,Cognitive Property
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,stimulus–response mappings,Cognitive Property
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,task sets,Cognitive Representation
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Kiesel et al.,Researcher
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,cognitive and motor task requirements,Task Property
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,bivalent responses,Concept
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,univalent responses,Concept
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,"Meiran, 2000",Citation
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,visual-spatial localization tasks,Task
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,categorize the location of a target stimulus,Task
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,2 × 2 array,Stimulus
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,left vs. right,ResponseCategory
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,up vs. down,ResponseCategory
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,fingers,ResponseModality
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,diagonal axis,SpatialFeature
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,response panel,Apparatus
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,lower left key,ResponseLocation
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,upper right key,ResponseLocation
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,"Brass et al., 2003",Citation
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,"Yeung and Monsell, 2003",Citation
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,response modality,Concept
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,manual,ResponseModality
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,response category,Concept
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,digits,ResponseCategory
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,directions,ResponseCategory
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,non-overlapping responses,Concept
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,stimuli were bivalent,Concept
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,left upper,StimulusLocation
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,left,Direction
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,up,Direction
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,right,Direction
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,down,Direction
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,univalent stimuli,Stimulus Type
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,bivalent stimuli,Stimulus Type
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,incongruent targets,Stimulus Type
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,congruent target stimuli,Stimulus Type
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,cued auditory task-switching paradigm,Experimental Paradigm
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,low to high,Semantic Category
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,stimulus categories,Experimental Variable
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,visual cue,Stimulus Type
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,tone,Stimulus Type
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,"Koch et al., 2003",Reference
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,"Rogers & Monsell, 1995",Reference
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,"Kiesel et al., 2010",Reference
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,"Nolden and Koch, 2022",Reference
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Nolden and Koch,Author
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,2022,Year
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Rubin & Koch,Author
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,2006,Year
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,pitch vs. loudness,Task
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,exogenous cuing of task set,Cognitive Phenomenon
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,task switching,Cognitive Process
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,vocal responses,Response Modality
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,task interference,Cognitive Phenomenon
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,response-based interference,Cognitive Phenomenon
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Goschke,Citation
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,2013,Year
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Nolden & Koch,Citation
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,2017,Year
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Seibold et al.,Citation
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,2019,Year
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,1996,Year
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,"Koch et al., 2018",Unknown
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,residual switch costs,Cognitive Effect
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,stimulus–response (S-R) mappings,Cognitive Concept
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,overlapping motor response sets,Experimental Condition
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,non-overlapping motor response sets,Experimental Condition
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,common semantic category,Cognitive Concept
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,response alternatives,Stimulus/Response Feature
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,semantic categories,Stimulus/Response Feature
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,"Nolden & Koch, 2022",Citation
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,"Allport et al., 1994",Citation
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,"Huebner et al., 2004",Citation
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,ncbi.nlm.nih.gov/pmc/articles/PMC10457221/#CR22,Reference
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,"Nolden et al., [2019]",Reference
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,http://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/#CR18,Reference
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Twenty-four,SampleSize
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,19 female,Demographics
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,age range: 18–37 years,Demographics
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,mean age: 25 years,Demographics
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,all but two left-handers were right-handed,Demographics
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Twenty-four different volunteers,SampleSize
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,20 female,Demographics
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,age range: 17–36 years,Demographics
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,mean age: 22 years,Demographics
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,normal or corrected to normal vision,ParticipantCriteria
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,normal hearing,ParticipantCriteria
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,partial course credit,Compensation
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,informed consent,EthicalConsideration
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,sensitivity analysis,StatisticalMethod
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,g*power,Software
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,"Faul et al., [2009]",Reference
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,http://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/#CR001,Reference
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,alpha level of 0.05,StatisticalParameter
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,power (1-beta) of 0.8,StatisticalParameter
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,RT switch costs,Measure
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,correlation between measures,StatisticalParameter
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,0.93,Value
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,2 as number of measurements,StatisticalParameter
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,minimum effect size f of 0.08,StatisticalResult
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Auditory stimuli,StimulusType
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,simple pitch tones,Stimulus
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,500 ms,Duration
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,three harmonics,AcousticProperty
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,cosine-shaped onset and offset ramps,AcousticProperty
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,10 ms,Duration
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,300 Hz,Frequency
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,540 Hz,Frequency
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,972 Hz,Frequency
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,"low, medium, high",Level
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,70 dB SPL,Intensity
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Grundig VIA High Definition Audio Headphones,Equipment
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Visual cues,StimulusType
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,TONHÖHE,CueWord
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,LAUTSTÄRKE,CueWord
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,17 inch screen,Display
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,1280 × 1024 pixels,Resolution
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,white on black,DisplayProperty
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Courier New,Font
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,19 pt,FontSize
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,MATLAB,Software
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,congruent and incongruent error rates,Measure
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,effect size f,StatisticalMeasure
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,0.28,Value
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,between-group comparison,StatisticalDesign
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,cue-repetition benefits,CognitiveMeasure
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,1:1 cue-to-task mapping,ExperimentalDesign
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,medium,StimulusLevel
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,congruent,CongruencyLevel
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,neutral,CongruencyLevel
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,incongruent,CongruencyLevel
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,C,ResponseKey
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,M,ResponseKey
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,A,ResponseKey
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,O,ResponseKey
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,voice key,MeasurementDevice
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,German standard keyboard,Device
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,participants,Subject
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,RTs,Measure
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,E-Prime 2,Software
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,12 mixed task blocks,ExperimentalDesign
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,96 trials each,ExperimentalDesign
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,1152 trials in total,ExperimentalDesign
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,practice block with 48 trials,ExperimentalDesign
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,two tasks,ExperimentalTask
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,ratio: 1:1,TaskRatio
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,three possible congruency levels,ExperimentalCondition
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,ratio: 1:1:1,TaskRatio
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,blank screen,Stimulus
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,response-cue interval (RCI),TemporalParameter
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,900 ms,TemporalDuration
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,100 ms,TemporalDuration
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,sound,Stimulus
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,short CSI,TemporalParameter
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,long CSI,TemporalParameter
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,4000 ms,TemporalDuration
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,visual feedback,FeedbackType
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,“Fehler”,FeedbackLabel
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,“Schneller”,FeedbackLabel
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,inter-trial interval,TemporalParameter
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,vocally,ResponseType
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,preceding cue,Stimulus
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,overlapping,ResponseSet
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,non-overlapping,ResponseSet
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,FEHLER,Stimulus
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,error,Stimulus
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,transition,Variable
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,repetition,Condition
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,switch,Condition
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,congruency,Variable
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,neutral congruency,Condition
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,short,Condition
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,long,Condition
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,non-overlap,Condition
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Practice trials,TrialType
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,first trial,TrialType
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,RT outliers,ExclusionCriterion
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,ANOVA,StatisticalMethod
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,repetitions,TrialType
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,switches,TrialType
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Cousineau,Person
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Morey,Person
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,2005,Year
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,2008,Year
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Fig. 2,Figure
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Fig. 3,Figure
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,general preparation effect,CognitiveEffect
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,incongruent trials,ExperimentalCondition
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,congruent trials,ExperimentalCondition
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,distractor-specific preparation,CognitiveProcess
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,task switches,CognitiveProcess
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,preparatory reduction,CognitiveEffect
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,"Monsell & Mizon, 2006",Reference
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,speed-accuracy trade off,CognitiveEffect
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,"F(1, 46) = 5.00",Statistical Result
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,p < 0.04,Statistical Result
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,η_g^2 = 0.002,Statistical Result
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,"F(1, 46) = 16.81",Statistical Result
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,p < 0.001,Statistical Result
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,η_g^2 = 0.107,Statistical Result
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,"F(1, 46) = 9.28",Statistical Result
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,p < 0.01,Statistical Result
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,η_g^2 = 0.001,Statistical Result
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,ANOVAs,Statistical Method
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,F,Statistic
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,p,Statistic
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,η_g^2,EffectSize
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,irrelevant feature dimension,StimulusProperty
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,general preparation benefits,Effect
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,short CSI condition,ExperimentalCondition
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,long CSI condition,ExperimentalCondition
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,750 ms,ResponseTime
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,690 ms,ReactionTime
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,60 ms,ReactionTimeDifference
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,624 ms,ReactionTime
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,592 ms,ReactionTime
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,32 ms,ReactionTimeDifference
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,repeated-measures ANOVA,StatisticalMethod
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,manual task,ResponseModality
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,vocal task,ResponseModality
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,824 ms,ReactionTime
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,959 ms,ReactionTime
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,"F(1, 23) = 10.87",StatisticalValue
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,ηg2 = 0.022,EffectSize
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,"F(1, 23) = 29.76",StatisticalValue
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,ηg2 = 0.114,EffectSize
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,F < 1,StatisticalValue
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,F < 2.14,StatisticalValue
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,F < 2.88,StatisticalValue
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Table 1,Reference
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,"Philipp & Koch, 2011",Citation
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Congruency,CognitiveEffect
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Response modality,ExperimentalVariable
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Transition,ExperimentalVariable
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,manual response modality,ExperimentalVariable
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,vocal response modality,ExperimentalVariable
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,preparatory reduction of switch costs,CognitiveEffect
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,repeated measures ANOVAs,StatisticalMethod
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,"F(1, 23) = 9.28",StatisticalResult
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,"F(1, 23) = 9.56",StatisticalResult
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,η_g^2 = 0.003,StatisticalResult
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,"F(1, 23) = 35.07",StatisticalResult
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,η_g^2 = 0.026,StatisticalResult
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,158 ms,Measurement
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,118 ms,Measurement
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,working memory,Cognitive Process
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,stimulus onset,Concept
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,mapping of the manual responses,Concept
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,irrelevant responses,Concept
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,irrelevant response modality,Concept
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,correct semantic category,Concept
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,null-effect,StatisticalResult
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,further research,Concept
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,experimental manipulations,Method
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,greater sample sizes,Method
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,selection of the relevant motor response modality,CognitiveProcess
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,relevant response options,Concept
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,"Hoffmann et al., 2022",Citation
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,response modality effects,Effect
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,novel paradigm,Method
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,motor response set overlap,ExperimentalFactor
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,switch-costs,Effect
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,"Gade & Koch, 2007",Citation
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,pitch task,Task
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,loudness task,Task
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,vocal-verbal responses,ResponseType
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,letters C and M,ResponseKey
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,spoken letters A and O,ResponseKey
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,stimulus properties,StimulusFeature
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,response selection,CognitiveProcess
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,task switch preparation,CognitiveProcess
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,"Wendt & Kiesel, 2008",Citation
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Experiment 1a,Experiment
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Experiment 1b,Experiment
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Allport A,Author
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Styles EA,Author
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Hsieh S,Author
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Brass M,Author
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Ruge H,Author
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Meiran N,Author
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Rubin O,Author
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Koch I,Author
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Zysset S,Author
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Prinz W,Author
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,von Cramon DY,Author
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Cousineau D,Author
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,NeuroImage,Journal
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Tutorials in Quantitative Methods for Psychology,Journal
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,MIT Press,Publisher
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Springer Nature,Publisher
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,PMC10457221,Publication ID
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,14568472,PMID
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Quantitative Methods for Psychology,Journal
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Confidence intervals in within-subject designs: A simpler solution to Loftus and Masson’s method,Title
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,D Cousineau,Author
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Behavior Research Methods,Journal
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Statistical power analyses using G*Power 3.1: Tests for correlation and regression analyses,Title
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,F Faul,Author
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,E Erdfelder,Author
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,A Buchner,Author
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,A-G Lang,Author
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,2009,Publication Year
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Memory & Cognition,Journal
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,The influence of overlapping response sets on task inhibition,Title
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,M Gade,Author
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,I Koch,Author
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,2007,Publication Year
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Action science: Foundations of an emerging discipline,Book Title
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,"Volition in action: Intentions, control dilemmas and the dynamic regulation of intentional control",Title
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,T Goschke,Author
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,W Prinz,Editor
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,A Beisert,Editor
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,A Herwig,Editor
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Hoffmann M,Author
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,L Huestegge,Author
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,50,Volume
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,1563–1577,Pages
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,10.3758/s13421-022-01287-1,DOI
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,PMC9507999,PMCID
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,35199283,PMID
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,M Hoffmann,Author
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Acta Psychologica,Journal
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,2004,Year
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,115,Volume
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,211–234,Pages
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,10.1016/j.actpsy.2003.12.007,DOI
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,14962401,PMID
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,M Huebner,Author
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,RH Kluwe,Author
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,A Luna-Rodriguez,Author
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,A Peters,Author
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Psychological Research Psychologische Forschung,Journal
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,70,Volume
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,245–261,Pages
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,10.1007/s00426-005-0219-8,DOI
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,16151720,PMID
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Huebner R,Author
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Druey MD,Author
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,cognitive control,Cognitive Process
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,sequential multitasking,Cognitive Process
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,human multitasking,Cognitive Process
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,dual-task,Cognitive Process
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,cognitive structure,Cognitive Process
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,flexibility,Cognitive Process
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,plasticity,Cognitive Process
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Psychological Bulletin,Publication
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Springer,Publisher
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Kiesel A,Author
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Steinhauser M,Author
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Wendt M,Author
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Falkenstein M,Author
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Jost K,Author
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Philipp AM,Author
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Johannsen L,Author
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Müller H,Author
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Poljac E,Author
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Prinz,Author
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,W. Equivalence of cognitive processes in brain-imaging and behavioral studies: Evidence from task switching,Article
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,H Ruge,Author
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,M Brass,Author
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,O Rubin,Author
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,N Meiran,Author
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,2003,Year
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,20,Volume
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,572–577,Pages
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,10.1016/S1053-8119(03)00206-4,DOI
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,14527617,PMID
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Journal of Experimental Psychology: Human Perception and Performance,Journal
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Clever homunculus: Is there an endogenous act of control in the explicit task-cuing procedure?,Article
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,GD Logan,Author
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,C Bundesen,Author
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,29,Volume
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,575–599,Pages
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,10.1037/0096-1523.29.3.575,DOI
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,12848327,PMID
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,"Journal of Experimental Psychology: Learning, Memory, and Cognition",Journal
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Reconfiguration of processing mode prior to task performance,Article
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,22,Volume
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,1423–1442,Pages
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Reconfiguration of stimulus task sets and response task sets during task switchi,Article
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Monsell S,Author
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Driver J,Author
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Control of cognitive processes: Attention and Performance XVIII,Book Title
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Mizon GA,Author
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Can the task-cuing paradigm measure an endogenous task-set reconfiguration process?,Article Title
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,32,Volume
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,493–516,Page Range
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,10.1037/0096-1523.32.3.493,DOI
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Morey RD,Author
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Confidence intervals from normalized data: A correction to Cousineau (2005),Article Title
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Tutorial in Quantitative Methods for Psychology,Journal Title
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,4,Volume
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,61–64,Page Range
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,10.20982/tqmp.04.2.p061,DOI
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Nolden S,Author
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Ibrahim CN,Author
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Cognitive control in the cocktail party: Preparing selective attention to dichotically presented voices supports distractor suppression,Article Title
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,"Attention, Perception & Psychophysics",Journal Title
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,81,Volume
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,727–737,Page Range
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,10.3758/s13414-018-1620-x,DOI
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Intentional switching of auditory attention between long and short sequential tone patterns,Title
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,79,Volume
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,1132-1146,Pages
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,28205053,PMID
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,10.3758/s13414-017-1298-5,DOI
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,The role of response set overlap for flexibility and cognitive control in auditory multitasking,Title
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,223,Volume
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,103499,Pages
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,35007879,PMID
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,10.1016/j.actpsy.2022.103499,DOI
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,The role of response modalities in cognitive task representations,Title
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Advances in Cognitive Psychology,Journal
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,7,Volume
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,2011,Publication Year
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,31-38,Pages
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,10.2478/v10053-008-0085-1,DOI
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Rogers RD,Author
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Costs of a predictable switch between simple cognitive tasks,Title
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Journal of Experimental Psychology: General,Journal
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,1995,Year
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,124,Volume
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,207–231,Pages
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,10.1037/0096-3445.124.2.207,DOI
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Exogenous influences on task-set activation in task switching,Title
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Quarterly Journal of Experimental Psychology,Journal
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,59,Volume
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,1033–1046,Pages
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,10.1080/02724980543000105,DOI
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Schuch S,Author
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,The costs of changing the representation of action: Response repetition and response-response compatibility in dual tasks,Title
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,30,Volume
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,566–582,Pages
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,10.1037/0096-1523.30.3.566,DOI
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Seibold JC,Author
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Proctor RW,Author
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Vu K-PL,Author
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Response repetitions in auditory task switching: The influence of spatial response distance and of the response-stimulus interval,Title
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,199,Volume
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,102875,Pages
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,31357092,PMID
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,10.1016/j.actpsy.2019.102875,DOI
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,The impact of stimulus-specific practice and task instructions on response congruency effects between tasks,Title
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,72,Volume
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,425–432,Pages
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,17546462,PMID
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,10.1007/s00426-007-0117-3,DOI
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Yeung N,Author
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Switching between tasks of unequal familiarity: T,Title
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,455–469,Pages
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,10.1037/0096-1523.29.2.455,DOI
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,12760628,PMID
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10457221/,Switching between tasks of unequal familiarity: The role of stimulus-attribute and response-set selection,Title
+https://www.fao.org/3/y4671e/y4671e06.htm,chronic food insecurity,Concept
+https://www.fao.org/3/y4671e/y4671e06.htm,transitory food insecurity,Concept
+https://www.fao.org/3/y4671e/y4671e06.htm,trade liberalization,Policy
+https://www.fao.org/3/y4671e/y4671e06.htm,2002 food crisis in Southern Africa,Event
+https://www.fao.org/3/y4671e/y4671e06.htm,food security,Concept
+https://www.fao.org/3/y4671e/y4671e06.htm,World Food Summit (WFS),Event
+https://www.fao.org/3/y4671e/y4671e06.htm,1974,Year
+https://www.fao.org/3/y4671e/y4671e06.htm,1996,Year
+https://www.fao.org/3/y4671e/y4671e06.htm,FAO,Organization
+https://www.fao.org/3/y4671e/y4671e06.htm,World Bank,Organization
+https://www.fao.org/3/y4671e/y4671e06.htm,mid-1970s,Time Period
+https://www.fao.org/3/y4671e/y4671e06.htm,mid-1980s,Time Period
+https://www.fao.org/3/y4671e/y4671e06.htm,international food problems,Issue
+https://www.fao.org/3/y4671e/y4671e06.htm,global food crisis,Event
+https://www.fao.org/3/y4671e/y4671e06.htm,food supply problems,Issue
+https://www.fao.org/3/y4671e/y4671e06.htm,price stability of basic foodstuffs,Economic Concept
+https://www.fao.org/3/y4671e/y4671e06.htm,international and national responsibility,Policy Concept
+https://www.fao.org/3/y4671e/y4671e06.htm,World Food Conference of 1974,Event
+https://www.fao.org/3/y4671e/y4671e06.htm,famine,Disease
+https://www.fao.org/3/y4671e/y4671e06.htm,hunger,Disease
+https://www.fao.org/3/y4671e/y4671e06.htm,food crisis,Event
+https://www.fao.org/3/y4671e/y4671e06.htm,Green Revolution,Event
+https://www.fao.org/3/y4671e/y4671e06.htm,poverty,Socioeconomic Condition
+https://www.fao.org/3/y4671e/y4671e06.htm,malnutrition,Disease
+https://www.fao.org/3/y4671e/y4671e06.htm,natural disasters,Event
+https://www.fao.org/3/y4671e/y4671e06.htm,economic collapse,Event
+https://www.fao.org/3/y4671e/y4671e06.htm,conflict,Event
+https://www.fao.org/3/y4671e/y4671e06.htm,protein-energy malnutrition,Disease
+https://www.fao.org/3/y4671e/y4671e06.htm,food safety,Concept
+https://www.fao.org/3/y4671e/y4671e06.htm,nutritional balance,Concept
+https://www.fao.org/3/y4671e/y4671e06.htm,food composition,Concept
+https://www.fao.org/3/y4671e/y4671e06.htm,minor nutrient requirements,Concept
+https://www.fao.org/3/y4671e/y4671e06.htm,food preferences,Concept
+https://www.fao.org/3/y4671e/y4671e06.htm,context specificity,Concept
+https://www.fao.org/3/y4671e/y4671e06.htm,human security,Concept
+https://www.fao.org/3/y4671e/y4671e06.htm,1994 UNDP Human Development Report,Document
+https://www.fao.org/3/y4671e/y4671e06.htm,human rights,Concept
+https://www.fao.org/3/y4671e/y4671e06.htm,development,Concept
+https://www.fao.org/3/y4671e/y4671e06.htm,WIDER,Organization
+https://www.fao.org/3/y4671e/y4671e06.htm,public action,Concept
+https://www.fao.org/3/y4671e/y4671e06.htm,deprivation,Condition
+https://www.fao.org/3/y4671e/y4671e06.htm,social security,Concept
+https://www.fao.org/3/y4671e/y4671e06.htm,health,Concept
+https://www.fao.org/3/y4671e/y4671e06.htm,nutrition,Concept
+https://www.fao.org/3/y4671e/y4671e06.htm,1996 World Food Summit,Event
+https://www.fao.org/3/y4671e/y4671e06.htm,The State,Document
+https://www.fao.org/3/y4671e/y4671e06.htm,Amartya Sen,Person
+https://www.fao.org/3/y4671e/y4671e06.htm,entitlements,Concept
+https://www.fao.org/3/y4671e/y4671e06.htm,hungry or undernourished people,Population
+https://www.fao.org/3/y4671e/y4671e06.htm,nutritional status,Health Indicator
+https://www.fao.org/3/y4671e/y4671e06.htm,vulnerability,Concept
+https://www.fao.org/3/y4671e/y4671e06.htm,Household food security,Concept
+https://www.fao.org/3/y4671e/y4671e06.htm,dietary needs,Health Concept
+https://www.fao.org/3/y4671e/y4671e06.htm,food insecurity,Concept
+https://www.fao.org/3/y4671e/y4671e06.htm,chronic hunger,Concept
+https://www.fao.org/3/y4671e/y4671e06.htm,sub-nutrition,Condition
+https://www.fao.org/3/y4671e/y4671e06.htm,dietary energy requirements,Requirement
+https://www.fao.org/3/y4671e/y4671e06.htm,food balance sheets,Measurement Method
+https://www.fao.org/3/y4671e/y4671e06.htm,national income distribution,Economic Indicator
+https://www.fao.org/3/y4671e/y4671e06.htm,consumer expenditure data,Economic Indicator
+https://www.fao.org/3/y4671e/y4671e06.htm,staple foods,Food Type
+https://www.fao.org/3/y4671e/y4671e06.htm,energy intake,Nutritional Measure
+https://www.fao.org/3/y4671e/y4671e06.htm,SOFI 2001,Report
+https://www.fao.org/3/y4671e/y4671e06.htm,per capita availability,Measurement
+https://www.fao.org/3/y4671e/y4671e06.htm,apparent consumption,Measurement
+https://www.fao.org/3/y4671e/y4671e06.htm,food expenditure,Economic Indicator
+https://www.fao.org/3/y4671e/y4671e06.htm,income categories,Economic Indicator
+https://www.fao.org/3/y4671e/y4671e06.htm,consumer expenditure surveys,Data Source
+https://www.fao.org/3/y4671e/y4671e06.htm,poverty lines,Economic Indicator
+https://www.fao.org/3/y4671e/y4671e06.htm,extreme poverty,Concept
+https://www.fao.org/3/y4671e/y4671e06.htm,food production,Economic Sector
+https://www.fao.org/3/y4671e/y4671e06.htm,trade in basic foodstuffs,Economic Activity
+https://www.fao.org/3/y4671e/y4671e06.htm,cereals,Food Type
+https://www.fao.org/3/y4671e/y4671e06.htm,national food balance sheets,Data Source
+https://www.fao.org/3/y4671e/y4671e06.htm,low income countries,Development Category
+https://www.fao.org/3/y4671e/y4671e06.htm,middle income countries,Development Category
+https://www.fao.org/3/y4671e/y4671e06.htm,upper income countries,Development Category
+https://www.fao.org/3/y4671e/y4671e06.htm,agricultural productivity growth,Concept
+https://www.fao.org/3/y4671e/y4671e06.htm,shocks,Concept
+https://www.fao.org/3/y4671e/y4671e06.htm,agricultural trade regime,Concept
+https://www.fao.org/3/y4671e/y4671e06.htm,unreliable data on production,Problem
+https://www.fao.org/3/y4671e/y4671e06.htm,unrecorded trade,Problem
+https://www.fao.org/3/y4671e/y4671e06.htm,food insecure countries,Group
+https://www.fao.org/3/y4671e/y4671e06.htm,sub-Saharan Africa,Region
+https://www.fao.org/3/y4671e/y4671e06.htm,Southern Africa,Region
+https://www.fao.org/3/y4671e/y4671e06.htm,Malawi,Country
+https://www.fao.org/3/y4671e/y4671e06.htm,roots and tubers,Food Category
+https://www.fao.org/3/y4671e/y4671e06.htm,subsistence,Concept
+https://www.fao.org/3/y4671e/y4671e06.htm,Brazil,Country
+https://www.fao.org/3/y4671e/y4671e06.htm,India,Country
+https://www.fao.org/3/y4671e/y4671e06.htm,Nigeria,Country
+https://www.fao.org/3/y4671e/y4671e06.htm,Russian Federation,Country
+https://www.fao.org/3/y4671e/y4671e06.htm,intra-country gap,Concept
+https://www.fao.org/3/y4671e/y4671e06.htm,national level,Analytical Level
+https://www.fao.org/3/y4671e/y4671e06.htm,individual level,Analytical Level
+https://www.fao.org/3/y4671e/y4671e06.htm,Punjab,Region
+https://www.fao.org/3/y4671e/y4671e06.htm,Haryana,Region
+https://www.fao.org/3/y4671e/y4671e06.htm,Northern Nigeria,Location
+https://www.fao.org/3/y4671e/y4671e06.htm,Guatemala,Location
+https://www.fao.org/3/y4671e/y4671e06.htm,agricultural liberalization,Concept
+https://www.fao.org/3/y4671e/y4671e06.htm,liberalization,Concept
+https://www.fao.org/3/y4671e/y4671e06.htm,1986,Date
+https://www.fao.org/3/y4671e/y4671e06.htm,international food prices,EconomicIndicator
+https://www.fao.org/3/y4671e/y4671e06.htm,foreign exchange earnings,EconomicIndicator
+https://www.fao.org/3/y4671e/y4671e06.htm,domestic food production,EconomicIndicator
+https://www.fao.org/3/y4671e/y4671e06.htm,household incomes,EconomicIndicator
+https://www.fao.org/3/y4671e/y4671e06.htm,acute food crisis,Concept
+https://www.fao.org/3/y4671e/y4671e06.htm,drought,NaturalDisaster
+https://www.fao.org/3/y4671e/y4671e06.htm,economic shock,EconomicEvent
+https://www.fao.org/3/y4671e/y4671e06.htm,humanitarian problem,Crisis
+https://www.fao.org/3/y4671e/y4671e06.htm,transition in trade regimes,Concept
+https://www.fao.org/3/y4671e/y4671e06.htm,International grain markets,EconomicIndicator
+https://www.fao.org/3/y4671e/y4671e06.htm,1990s,Date
+https://www.fao.org/3/y4671e/y4671e06.htm,Uruguay Round (UR),Event
+https://www.fao.org/3/y4671e/y4671e06.htm,Tropical commodity export prices,EconomicIndicator
+https://www.fao.org/3/y4671e/y4671e06.htm,Prebisch-Singer downward trend,EconomicTrend
+https://www.fao.org/3/y4671e/y4671e06.htm,volatility in production and prices,EconomicIndicator
+https://www.fao.org/3/y4671e/y4671e06.htm,Maize yields,AgriculturalIndicator
+https://www.fao.org/3/y4671e/y4671e06.htm,maize production,AgriculturalIndicator
+https://www.fao.org/3/y4671e/y4671e06.htm,1988/89,Date
+https://www.fao.org/3/y4671e/y4671e06.htm,agricultural institutions,Organization
+https://www.fao.org/3/y4671e/y4671e06.htm,Chow tests,StatisticalMethod
+https://www.fao.org/3/y4671e/y4671e06.htm,Zambia,Country
+https://www.fao.org/3/y4671e/y4671e06.htm,agricultural performance,EconomicIndicator
+https://www.fao.org/3/y4671e/y4671e06.htm,climate change,Event
+https://www.fao.org/3/y4671e/y4671e06.htm,Africa,Region
+https://www.fao.org/3/y4671e/y4671e06.htm,climatic variability,Environmental Factor
+https://www.fao.org/3/y4671e/y4671e06.htm,flood,Extreme Event
+https://www.fao.org/3/y4671e/y4671e06.htm,storms,Extreme Event
+https://www.fao.org/3/y4671e/y4671e06.htm,health status,Health Factor
+https://www.fao.org/3/y4671e/y4671e06.htm,State of global food insecurity,Policy Analysis Term
+https://www.fao.org/3/y4671e/y4671e06.htm,chronic sub-nutrition,Health Condition
+https://www.fao.org/3/y4671e/y4671e06.htm,"transitory, acute insecurity",Health Condition
+https://www.fao.org/3/y4671e/y4671e06.htm,economic volatility,Economic Factor
+https://www.fao.org/3/y4671e/y4671e06.htm,food system volatility,Economic Factor
+https://www.fao.org/3/y4671e/y4671e06.htm,multi-criteria analysis (MCA),Analytical Method
+https://www.fao.org/3/y4671e/y4671e06.htm,inadequate food intake,Health Factor
+https://www.fao.org/3/y4671e/y4671e06.htm,dietary energy supply,Nutritional Factor
+https://www.fao.org/3/y4671e/y4671e06.htm,subsistence to marketing,Economic Transition
+https://www.fao.org/3/y4671e/y4671e06.htm,short-term nutritional stress,Health Condition
+https://www.fao.org/3/y4671e/y4671e06.htm,communicable diseases,Health Condition
+https://www.fao.org/3/y4671e/y4671e06.htm,HIV/AIDS,Disease
+https://www.fao.org/3/y4671e/y4671e06.htm,spatial distribution,Geographic Factor
+https://www.fao.org/3/y4671e/y4671e06.htm,vulnerability assessment,Analytical Method
+https://www.fao.org/3/y4671e/y4671e06.htm,vulnerability mapping,Analytical Method
+https://www.fao.org/3/y4671e/y4671e06.htm,Food Information and Vulnerability Mapping Systems (FIVIMS),Organization
+https://www.fao.org/3/y4671e/y4671e06.htm,World Food Programme (WFP),Organization
+https://www.fao.org/3/y4671e/y4671e06.htm,Sen’s entitlement theory,Theory
+https://www.fao.org/3/y4671e/y4671e06.htm,food needs,Concept
+https://www.fao.org/3/y4671e/y4671e06.htm,entitlement failure,Concept
+https://www.fao.org/3/y4671e/y4671e06.htm,ethical dimension,Concept
+https://www.fao.org/3/y4671e/y4671e06.htm,human rights dimension,Concept
+https://www.fao.org/3/y4671e/y4671e06.htm,chronic poverty,Disease
+https://www.fao.org/3/y4671e/y4671e06.htm,international committees,Organization
+https://www.fao.org/3/y4671e/y4671e06.htm,Onora O’Neill,Person
+https://www.fao.org/3/y4671e/y4671e06.htm,right to food,Concept
+https://www.fao.org/3/y4671e/y4671e06.htm,duties,Concept
+https://www.fao.org/3/y4671e/y4671e06.htm,obligations,Concept
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,Tramadol,Drug
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,chronic pain,Disease
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,opioid,Drug Class
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,pain relief,Medical Concept
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,side effects,Medical Concept
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,systematic review,Research Method
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,meta-analysis,Research Method
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,cardiac complications,Disease
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,morphine,Drug
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,serotonin,Biomolecule
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,norepinephrine,Biomolecule
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,osteoarthritis,Disease
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,neuropathic pain,Disease
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,chest pain,Symptom
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,coronary artery disease,Disease
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,heart failure,Disease
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,constipation,Symptom
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,nausea,Symptom
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,dizziness,Symptom
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,drowsiness,Symptom
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,pain intensity,ClinicalMeasurement
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,numeric rating scale (NRS),ClinicalMeasurement
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,function,ClinicalMeasurement
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,quality of life,ClinicalMeasurement
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,Jessica Otte,Person
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,Houman Danesh,Person
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,Department of Family Medicine,Organization
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,The University of British Columbia,Organization
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,Therapeutics Initiative,Organization
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,Icahn School of Medicine at Mount Sinai,Organization
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,pain,Disease
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,serious adverse events,Medical Condition
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,functional improvement,Medical Condition
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,withdrawal,Medical Condition
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,tolerability,Medical Condition
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,attrition bias,Medical Condition
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,Vancouver,Location
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,British Columbia,Location
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,Canada,Location
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,New York City,Location
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,cardiac events,Disease
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,heart rhythm disturbances,Disease
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,Synthetic Opioids,Drug
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,Chronic Cancer Pain,Disease
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,OTC Pain Meds,Drug
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,Music Therapy,Treatment
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,Opioid Abuse,Disease
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,Opioid Toxicity,Disease
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,naloxone,Drug
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,nalmefene,Drug
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,Opioid Equivalents and Conversions,Medical Concept
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,Opioid-Induced Constipation,Disease
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,Pain Management in Dentistry,Medical Concept
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,Opioid-Related Emergencies,Medical Condition
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,Dangerous Highs,Medical Condition
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,cookies,Technology
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,browser,Technology
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,privacy preferences,Concept
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,logging in,Action
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,filling in forms,Action
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,traffic sources,Concept
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,performance of our site,Concept
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,aggregated information,Concept
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,advertising partners,Organization
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,profile of your interests,Concept
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,targeted advertising,Concept
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,enhanced functionality,Concept
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,personalisation,Concept
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,third party providers,Organization
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,Onetrust,Organization
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,cookie-consent,Service
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,bing.com,Organization
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,angina,Disease
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,angina pectoris,Disease
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,patient safety,Concept
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,adverse effects,Side Effect
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,analgesia,Treatment
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,analgesic,Drug
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,painkiller,Drug
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,drug safety,Concept
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,treatment safety,Concept
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,clinical research,Study Type
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,clinical trials,Study Type
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,clinical studies,Study Type
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,pre-clinical trial,Study Type
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,double-blind study,Study Type
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,double-blind studies,Study Type
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,single-blind study,Study Type
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,single-blind studies,Study Type
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,Medscape,Website
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,thrtle.com,Website
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,contextweb.com,Website
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,casalemedia.com,Website
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,rubiconproject.com,Website
+https://www.medscape.com/viewarticle/time-reconsider-tramadol-chronic-pain-2025a1000ria,3lift.com,Website
+https://www.frontiersin.org/news/2025/09/01/rectangle-telescope-finding-habitable-planets,Prof Heidi Newberg,Person
+https://www.frontiersin.org/news/2025/09/01/rectangle-telescope-finding-habitable-planets,Rensselaer Polytechnic Institute,Organization
+https://www.frontiersin.org/news/2025/09/01/rectangle-telescope-finding-habitable-planets,astrophysicist,Title
+https://www.frontiersin.org/news/2025/09/01/rectangle-telescope-finding-habitable-planets,stars,CelestialBody
+https://www.frontiersin.org/news/2025/09/01/rectangle-telescope-finding-habitable-planets,telescope,Device
+https://www.frontiersin.org/news/2025/09/01/rectangle-telescope-finding-habitable-planets,rectangular mirror,Component
+https://www.frontiersin.org/news/2025/09/01/rectangle-telescope-finding-habitable-planets,circular mirror,Component
+https://www.frontiersin.org/news/2025/09/01/rectangle-telescope-finding-habitable-planets,habitable worlds,CelestialBody
+https://www.frontiersin.org/news/2025/09/01/rectangle-telescope-finding-habitable-planets,Earth,CelestialBody
+https://www.frontiersin.org/news/2025/09/01/rectangle-telescope-finding-habitable-planets,life,BiologicalConcept
+https://www.frontiersin.org/news/2025/09/01/rectangle-telescope-finding-habitable-planets,liquid water,ChemicalSubstance
+https://www.frontiersin.org/news/2025/09/01/rectangle-telescope-finding-habitable-planets,single-celled life,BiologicalConcept
+https://www.frontiersin.org/news/2025/09/01/rectangle-telescope-finding-habitable-planets,multicellular life,BiologicalConcept
+https://www.frontiersin.org/news/2025/09/01/rectangle-telescope-finding-habitable-planets,human life,BiologicalConcept
+https://www.frontiersin.org/news/2025/09/01/rectangle-telescope-finding-habitable-planets,universe,CelestialConcept
+https://www.frontiersin.org/news/2025/09/01/rectangle-telescope-finding-habitable-planets,extraterrestrial life,BiologicalConcept
+https://www.frontiersin.org/news/2025/09/01/rectangle-telescope-finding-habitable-planets,space,CelestialConcept
+https://www.frontiersin.org/news/2025/09/01/rectangle-telescope-finding-habitable-planets,speed of light,ScientificConcept
+https://www.frontiersin.org/news/2025/09/01/rectangle-telescope-finding-habitable-planets,sun,CelestialBody
+https://www.frontiersin.org/news/2025/09/01/rectangle-telescope-finding-habitable-planets,sun-like stars,CelestialBody
+https://www.frontiersin.org/news/2025/09/01/rectangle-telescope-finding-habitable-planets,light-years,UnitOfMeasure
+https://www.frontiersin.org/news/2025/09/01/rectangle-telescope-finding-habitable-planets,planets,CelestialBody
+https://www.frontiersin.org/news/2025/09/01/rectangle-telescope-finding-habitable-planets,Earth-like exoplanet,CelestialBody
+https://www.frontiersin.org/news/2025/09/01/rectangle-telescope-finding-habitable-planets,star,CelestialBody
+https://www.frontiersin.org/news/2025/09/01/rectangle-telescope-finding-habitable-planets,planet,CelestialBody
+https://www.frontiersin.org/news/2025/09/01/rectangle-telescope-finding-habitable-planets,10 microns,Wavelength
+https://www.frontiersin.org/news/2025/09/01/rectangle-telescope-finding-habitable-planets,thin human hair,Object
+https://www.frontiersin.org/news/2025/09/01/rectangle-telescope-finding-habitable-planets,visible light,Wavelength
+https://www.frontiersin.org/news/2025/09/01/rectangle-telescope-finding-habitable-planets,20 meters,Distance
+https://www.frontiersin.org/news/2025/09/01/rectangle-telescope-finding-habitable-planets,30 light-years,Distance
+https://www.frontiersin.org/news/2025/09/01/rectangle-telescope-finding-habitable-planets,Earth’s atmosphere,Location
+https://www.frontiersin.org/news/2025/09/01/rectangle-telescope-finding-habitable-planets,James Webb Space Telescope,Instrument
+https://www.frontiersin.org/news/2025/09/01/rectangle-telescope-finding-habitable-planets,JWST,Instrument
+https://www.frontiersin.org/news/2025/09/01/rectangle-telescope-finding-habitable-planets,6.5 meters,Distance
+https://www.frontiersin.org/news/2025/09/01/rectangle-telescope-finding-habitable-planets,20-meter space telescope,Instrument
+https://www.frontiersin.org/news/2025/09/01/rectangle-telescope-finding-habitable-planets,"multiple, smaller telescopes",Instrument
+https://www.frontiersin.org/news/2025/09/01/rectangle-telescope-finding-habitable-planets,shorter wavelength light,Wavelength
+https://www.frontiersin.org/news/2025/09/01/rectangle-telescope-finding-habitable-planets,10 billion times,Ratio
+https://www.frontiersin.org/news/2025/09/01/rectangle-telescope-finding-habitable-planets,starlight,Phenomenon
+https://www.frontiersin.org/news/2025/09/01/rectangle-telescope-finding-habitable-planets,starshade,Instrument
+https://www.frontiersin.org/news/2025/09/01/rectangle-telescope-finding-habitable-planets,tens of meters,Distance
+https://www.frontiersin.org/news/2025/09/01/rectangle-telescope-finding-habitable-planets,spacecraft,Vehicle
+https://www.frontiersin.org/news/2025/09/01/rectangle-telescope-finding-habitable-planets,space telescope,Device
+https://www.frontiersin.org/news/2025/09/01/rectangle-telescope-finding-habitable-planets,companion planet,CelestialBody
+https://www.frontiersin.org/news/2025/09/01/rectangle-telescope-finding-habitable-planets,infrared,Wavelength
+https://www.frontiersin.org/news/2025/09/01/rectangle-telescope-finding-habitable-planets,10 micron,Wavelength
+https://www.frontiersin.org/news/2025/09/01/rectangle-telescope-finding-habitable-planets,mirror,Component
+https://www.frontiersin.org/news/2025/09/01/rectangle-telescope-finding-habitable-planets,one by 20 meter rectangle,Measurement
+https://www.frontiersin.org/news/2025/09/01/rectangle-telescope-finding-habitable-planets,circle 6.5 meters in diameter,Measurement
+https://www.frontiersin.org/news/2025/09/01/rectangle-telescope-finding-habitable-planets,exoplanet,CelestialBody
+https://www.frontiersin.org/news/2025/09/01/rectangle-telescope-finding-habitable-planets,telescope mirror,Component
+https://www.frontiersin.org/news/2025/09/01/rectangle-telescope-finding-habitable-planets,Earth-like planets,CelestialBody
+https://www.frontiersin.org/news/2025/09/01/rectangle-telescope-finding-habitable-planets,three years,TimePeriod
+https://www.frontiersin.org/news/2025/09/01/rectangle-telescope-finding-habitable-planets,oxygen,Chemical
+https://www.frontiersin.org/news/2025/09/01/rectangle-telescope-finding-habitable-planets,photosynthesis,BiologicalProcess
+https://www.frontiersin.org/news/2025/09/01/rectangle-telescope-finding-habitable-planets,probe,Device
+https://www.frontiersin.org/news/2025/09/01/rectangle-telescope-finding-habitable-planets,rectangular telescope,Device
+https://www.medscape.com/viewarticle/second-dose-boosts-shingles-protection-adults-aged-65-years-2025a1000ro7,herpes zoster,Disease
+https://www.medscape.com/viewarticle/second-dose-boosts-shingles-protection-adults-aged-65-years-2025a1000ro7,immunocompromised,Condition
+https://www.medscape.com/viewarticle/second-dose-boosts-shingles-protection-adults-aged-65-years-2025a1000ro7,shingles,Disease
+https://www.medscape.com/viewarticle/second-dose-boosts-shingles-protection-adults-aged-65-years-2025a1000ro7,CDC,Organization
+https://www.medscape.com/viewarticle/second-dose-boosts-shingles-protection-adults-aged-65-years-2025a1000ro7,shingles vaccination,MedicalProcedure
+https://www.medscape.com/viewarticle/second-dose-boosts-shingles-protection-adults-aged-65-years-2025a1000ro7,two-dose series,MedicalProcedure
+https://www.medscape.com/viewarticle/second-dose-boosts-shingles-protection-adults-aged-65-years-2025a1000ro7,vaccine uptake,MedicalConcept
+https://www.medscape.com/viewarticle/second-dose-boosts-shingles-protection-adults-aged-65-years-2025a1000ro7,18.1%,Percentage
+https://www.medscape.com/viewarticle/second-dose-boosts-shingles-protection-adults-aged-65-years-2025a1000ro7,25.6%,Percentage
+https://www.medscape.com/viewarticle/second-dose-boosts-shingles-protection-adults-aged-65-years-2025a1000ro7,"Nadja A. Vielot, PhD",Person
+https://www.medscape.com/viewarticle/second-dose-boosts-shingles-protection-adults-aged-65-years-2025a1000ro7,Department of Family Medicine,Organization
+https://www.medscape.com/viewarticle/second-dose-boosts-shingles-protection-adults-aged-65-years-2025a1000ro7,University of North Carolina School of Medicine,Organization
+https://www.medscape.com/viewarticle/second-dose-boosts-shingles-protection-adults-aged-65-years-2025a1000ro7,"Chapel Hill, North Carolina",Location
+https://www.medscape.com/viewarticle/second-dose-boosts-shingles-protection-adults-aged-65-years-2025a1000ro7,shingles vaccine,Drug
+https://www.medscape.com/viewarticle/second-dose-boosts-shingles-protection-adults-aged-65-years-2025a1000ro7,Annals of Internal Medicine,Publication
+https://www.medscape.com/viewarticle/second-dose-boosts-shingles-protection-adults-aged-65-years-2025a1000ro7,effectiveness,MedicalConcept
+https://www.medscape.com/viewarticle/second-dose-boosts-shingles-protection-adults-aged-65-years-2025a1000ro7,safety,MedicalConcept
+https://www.medscape.com/viewarticle/second-dose-boosts-shingles-protection-adults-aged-65-years-2025a1000ro7,ophthalmicus,Disease
+https://www.medscape.com/viewarticle/second-dose-boosts-shingles-protection-adults-aged-65-years-2025a1000ro7,postherpetic neuralgia,Disease
+https://www.medscape.com/viewarticle/second-dose-boosts-shingles-protection-adults-aged-65-years-2025a1000ro7,recombinant zoster vaccine,Drug
+https://www.medscape.com/viewarticle/second-dose-boosts-shingles-protection-adults-aged-65-years-2025a1000ro7,RZV,Drug
+https://www.medscape.com/viewarticle/second-dose-boosts-shingles-protection-adults-aged-65-years-2025a1000ro7,live zoster vaccine,Drug
+https://www.medscape.com/viewarticle/second-dose-boosts-shingles-protection-adults-aged-65-years-2025a1000ro7,Medicare fee-for-service,Organization
+https://www.medscape.com/viewarticle/second-dose-boosts-shingles-protection-adults-aged-65-years-2025a1000ro7,Vielot,Person
+https://www.medscape.com/viewarticle/second-dose-boosts-shingles-protection-adults-aged-65-years-2025a1000ro7,Black individuals,DemographicGroup
+https://www.medscape.com/viewarticle/second-dose-boosts-shingles-protection-adults-aged-65-years-2025a1000ro7,non-Black individuals,DemographicGroup
+https://www.medscape.com/viewarticle/second-dose-boosts-shingles-protection-adults-aged-65-years-2025a1000ro7,Hispanic individuals,DemographicGroup
+https://www.medscape.com/viewarticle/second-dose-boosts-shingles-protection-adults-aged-65-years-2025a1000ro7,immunocompromised individuals,DemographicGroup
+https://www.medscape.com/viewarticle/second-dose-boosts-shingles-protection-adults-aged-65-years-2025a1000ro7,immunocompetent individuals,DemographicGroup
+https://www.medscape.com/viewarticle/second-dose-boosts-shingles-protection-adults-aged-65-years-2025a1000ro7,adults,DemographicGroup
+https://www.medscape.com/viewarticle/second-dose-boosts-shingles-protection-adults-aged-65-years-2025a1000ro7,shingles infection,Disease
+https://www.medscape.com/viewarticle/second-dose-boosts-shingles-protection-adults-aged-65-years-2025a1000ro7,dementia,Disease
+https://www.medscape.com/viewarticle/second-dose-boosts-shingles-protection-adults-aged-65-years-2025a1000ro7,Shirin Mazumder,Person
+https://www.medscape.com/viewarticle/second-dose-boosts-shingles-protection-adults-aged-65-years-2025a1000ro7,University of Tennessee Health Science Center,Organization
+https://www.medscape.com/viewarticle/second-dose-boosts-shingles-protection-adults-aged-65-years-2025a1000ro7,Memphis,Location
+https://www.medscape.com/viewarticle/second-dose-boosts-shingles-protection-adults-aged-65-years-2025a1000ro7,Tennessee,Location
+https://www.medscape.com/viewarticle/second-dose-boosts-shingles-protection-adults-aged-65-years-2025a1000ro7,National Center for Advancing Translational Science,Organization
+https://www.medscape.com/viewarticle/second-dose-boosts-shingles-protection-adults-aged-65-years-2025a1000ro7,Medscape Medical News,Organization
+https://www.medscape.com/viewarticle/second-dose-boosts-shingles-protection-adults-aged-65-years-2025a1000ro7,Drugmakers,Organization
+https://www.medscape.com/viewarticle/second-dose-boosts-shingles-protection-adults-aged-65-years-2025a1000ro7,US,Location
+https://www.medscape.com/viewarticle/second-dose-boosts-shingles-protection-adults-aged-65-years-2025a1000ro7,at Least 500 Drugs,Drug
+https://www.medscape.com/viewarticle/second-dose-boosts-shingles-protection-adults-aged-65-years-2025a1000ro7,January,Time
+https://www.medscape.com/viewarticle/second-dose-boosts-shingles-protection-adults-aged-65-years-2025a1000ro7,Gentle Hand Cleansers,Drug
+https://www.medscape.com/viewarticle/second-dose-boosts-shingles-protection-adults-aged-65-years-2025a1000ro7,Harsh Soaps,Drug
+https://www.medscape.com/viewarticle/second-dose-boosts-shingles-protection-adults-aged-65-years-2025a1000ro7,Vyjuvek Gene Therapy,Drug
+https://www.medscape.com/viewarticle/second-dose-boosts-shingles-protection-adults-aged-65-years-2025a1000ro7,DEB,Disease
+https://www.medscape.com/viewarticle/second-dose-boosts-shingles-protection-adults-aged-65-years-2025a1000ro7,$15-$22 Million,Cost
+https://www.medscape.com/viewarticle/second-dose-boosts-shingles-protection-adults-aged-65-years-2025a1000ro7,Herpes Zoster Oticus,Disease
+https://www.medscape.com/viewarticle/second-dose-boosts-shingles-protection-adults-aged-65-years-2025a1000ro7,acyclovir,Drug
+https://www.medscape.com/viewarticle/second-dose-boosts-shingles-protection-adults-aged-65-years-2025a1000ro7,zovirax,Drug
+https://www.medscape.com/viewarticle/second-dose-boosts-shingles-protection-adults-aged-65-years-2025a1000ro7,valacyclovir,Drug
+https://www.medscape.com/viewarticle/second-dose-boosts-shingles-protection-adults-aged-65-years-2025a1000ro7,valtrex,Drug
+https://www.medscape.com/viewarticle/second-dose-boosts-shingles-protection-adults-aged-65-years-2025a1000ro7,Rapid Review Quiz,Other
+https://www.medscape.com/viewarticle/second-dose-boosts-shingles-protection-adults-aged-65-years-2025a1000ro7,Fast Five Quiz,Other
+https://www.medscape.com/viewarticle/second-dose-boosts-shingles-protection-adults-aged-65-years-2025a1000ro7,Postherpetic Neuralgia,Disease
+https://www.medscape.com/viewarticle/second-dose-boosts-shingles-protection-adults-aged-65-years-2025a1000ro7,Eight Skin Rashes You Need to Know,Other
+https://www.medscape.com/viewarticle/second-dose-boosts-shingles-protection-adults-aged-65-years-2025a1000ro7,Higher Risk for Herp,Disease
+https://www.medscape.com/viewarticle/second-dose-boosts-shingles-protection-adults-aged-65-years-2025a1000ro7,IBD,Disease
+https://www.medscape.com/viewarticle/second-dose-boosts-shingles-protection-adults-aged-65-years-2025a1000ro7,ACNES,Disease
+https://www.medscape.com/viewarticle/second-dose-boosts-shingles-protection-adults-aged-65-years-2025a1000ro7,Seniors,Population
+https://www.medscape.com/viewarticle/second-dose-boosts-shingles-protection-adults-aged-65-years-2025a1000ro7,Adults aged 65 years,Population
+https://www.medscape.com/viewarticle/second-dose-boosts-shingles-protection-adults-aged-65-years-2025a1000ro7,herpes zoster vaccine,Vaccine
+https://www.medscape.com/viewarticle/second-dose-boosts-shingles-protection-adults-aged-65-years-2025a1000ro7,adults over 65,Population
+https://www.medscape.com/viewarticle/second-dose-boosts-shingles-protection-adults-aged-65-years-2025a1000ro7,immunizations,Medical Procedure
+https://www.medscape.com/viewarticle/second-dose-boosts-shingles-protection-adults-aged-65-years-2025a1000ro7,vaccination,Medical Procedure
+https://www.medscape.com/viewarticle/second-dose-boosts-shingles-protection-adults-aged-65-years-2025a1000ro7,geriatrics,Medical Specialty
+https://www.medscape.com/viewarticle/second-dose-boosts-shingles-protection-adults-aged-65-years-2025a1000ro7,elder care,Medical Specialty
+https://www.medscape.com/viewarticle/second-dose-boosts-shingles-protection-adults-aged-65-years-2025a1000ro7,geriatric medicine,Medical Specialty
+https://www.medscape.com/viewarticle/second-dose-boosts-shingles-protection-adults-aged-65-years-2025a1000ro7,older adults,Population Group
+https://www.medscape.com/viewarticle/second-dose-boosts-shingles-protection-adults-aged-65-years-2025a1000ro7,senior citizens,Population Group
+https://www.medscape.com/viewarticle/second-dose-boosts-shingles-protection-adults-aged-65-years-2025a1000ro7,elderly,Population Group
+https://www.medscape.com/viewarticle/second-dose-boosts-shingles-protection-adults-aged-65-years-2025a1000ro7,immunosuppression,Medical Condition
+https://www.medscape.com/viewarticle/second-dose-boosts-shingles-protection-adults-aged-65-years-2025a1000ro7,concerns of elderly,Medical Concern
+https://www.medscape.com/viewarticle/second-dose-boosts-shingles-protection-adults-aged-65-years-2025a1000ro7,adult vaccines,Medical Procedure
+https://www.medscape.com/viewarticle/second-dose-boosts-shingles-protection-adults-aged-65-years-2025a1000ro7,herpes zoster ophthalmicus,Disease
+https://www.medscape.com/viewarticle/second-dose-boosts-shingles-protection-adults-aged-65-years-2025a1000ro7,second dose,MedicalProcedure
+https://www.medscape.com/viewarticle/second-dose-boosts-shingles-protection-adults-aged-65-years-2025a1000ro7,Medscape,Organization
+https://www.theguardian.com/global-development/2025/oct/13/astro-ambassadors-stargazers-himalayas-hanle-ladakh-india,India,Location
+https://www.theguardian.com/global-development/2025/oct/13/astro-ambassadors-stargazers-himalayas-hanle-ladakh-india,dark sky reserve,Facility
+https://www.theguardian.com/global-development/2025/oct/13/astro-ambassadors-stargazers-himalayas-hanle-ladakh-india,Hanle,Location
+https://www.theguardian.com/global-development/2025/oct/13/astro-ambassadors-stargazers-himalayas-hanle-ladakh-india,Ladakh,Location
+https://www.theguardian.com/global-development/2025/oct/13/astro-ambassadors-stargazers-himalayas-hanle-ladakh-india,Tsering Dolkar,Person
+https://www.theguardian.com/global-development/2025/oct/13/astro-ambassadors-stargazers-himalayas-hanle-ladakh-india,Venus,Celestial Object
+https://www.theguardian.com/global-development/2025/oct/13/astro-ambassadors-stargazers-himalayas-hanle-ladakh-india,Milky Way,Celestial Object
+https://www.theguardian.com/global-development/2025/oct/13/astro-ambassadors-stargazers-himalayas-hanle-ladakh-india,Indian Astronomical Observatory,Facility
+https://www.theguardian.com/global-development/2025/oct/13/astro-ambassadors-stargazers-himalayas-hanle-ladakh-india,Indian Institute of Astrophysics,Organization
+https://www.theguardian.com/global-development/2025/oct/13/astro-ambassadors-stargazers-himalayas-hanle-ladakh-india,Bengaluru,Location
+https://www.theguardian.com/global-development/2025/oct/13/astro-ambassadors-stargazers-himalayas-hanle-ladakh-india,Niruj Mohan Ramanujam,Person
+https://www.theguardian.com/global-development/2025/oct/13/astro-ambassadors-stargazers-himalayas-hanle-ladakh-india,Himalayan Chandra telescope,Device
+https://www.theguardian.com/global-development/2025/oct/13/astro-ambassadors-stargazers-himalayas-hanle-ladakh-india,Digpa-ratsa Ri,Location
+https://www.theguardian.com/global-development/2025/oct/13/astro-ambassadors-stargazers-himalayas-hanle-ladakh-india,astronomy ambassadors,Role
+https://www.theguardian.com/global-development/2025/oct/13/astro-ambassadors-stargazers-himalayas-hanle-ladakh-india,2022,Date
+https://www.theguardian.com/global-development/2025/oct/13/astro-ambassadors-stargazers-himalayas-hanle-ladakh-india,2000,Date
+https://www.theguardian.com/global-development/2025/oct/13/astro-ambassadors-stargazers-himalayas-hanle-ladakh-india,light pollution,Environmental Issue
+https://www.theguardian.com/global-development/2025/oct/13/astro-ambassadors-stargazers-himalayas-hanle-ladakh-india,tourism,Industry
+https://www.theguardian.com/global-development/2025/oct/13/astro-ambassadors-stargazers-himalayas-hanle-ladakh-india,£1.70,Monetary Amount
+https://www.theguardian.com/global-development/2025/oct/13/astro-ambassadors-stargazers-himalayas-hanle-ladakh-india,"4,500 metres",Measurement
+https://www.theguardian.com/global-development/2025/oct/13/astro-ambassadors-stargazers-himalayas-hanle-ladakh-india,Dolkar,Person
+https://www.theguardian.com/global-development/2025/oct/13/astro-ambassadors-stargazers-himalayas-hanle-ladakh-india,Padma Chamchot,Person
+https://www.theguardian.com/global-development/2025/oct/13/astro-ambassadors-stargazers-himalayas-hanle-ladakh-india,Kesang Dorjey,Person
+https://www.theguardian.com/global-development/2025/oct/13/astro-ambassadors-stargazers-himalayas-hanle-ladakh-india,astro-tourism initiative,Program
+https://www.theguardian.com/global-development/2025/oct/13/astro-ambassadors-stargazers-himalayas-hanle-ladakh-india,astro-ambassador,Role
+https://www.theguardian.com/global-development/2025/oct/13/astro-ambassadors-stargazers-himalayas-hanle-ladakh-india,homestay,Facility
+https://www.theguardian.com/global-development/2025/oct/13/astro-ambassadors-stargazers-himalayas-hanle-ladakh-india,telescope,Equipment
+https://www.theguardian.com/global-development/2025/oct/13/astro-ambassadors-stargazers-himalayas-hanle-ladakh-india,stargazing,Activity
+https://www.theguardian.com/global-development/2025/oct/13/astro-ambassadors-stargazers-himalayas-hanle-ladakh-india,deep-sky exploration,Activity
+https://www.theguardian.com/global-development/2025/oct/13/astro-ambassadors-stargazers-himalayas-hanle-ladakh-india,Ladakhi culture,Culture
+https://www.theguardian.com/global-development/2025/oct/13/astro-ambassadors-stargazers-himalayas-hanle-ladakh-india,2023,Date
+https://www.theguardian.com/global-development/2025/oct/13/astro-ambassadors-stargazers-himalayas-hanle-ladakh-india,£17,MonetaryAmount
+https://www.theguardian.com/global-development/2025/oct/13/astro-ambassadors-stargazers-himalayas-hanle-ladakh-india,five-bedroom house,Facility
+https://www.theguardian.com/global-development/2025/oct/13/astro-ambassadors-stargazers-himalayas-hanle-ladakh-india,home-cooked meals,Food
+https://www.theguardian.com/global-development/2025/oct/13/astro-ambassadors-stargazers-himalayas-hanle-ladakh-india,"lentils, vegetables and rice",Food
+https://www.theguardian.com/global-development/2025/oct/13/astro-ambassadors-stargazers-himalayas-hanle-ladakh-india,college graduate,EducationLevel
+https://www.theguardian.com/global-development/2025/oct/13/astro-ambassadors-stargazers-himalayas-hanle-ladakh-india,government job,Job
+https://www.theguardian.com/global-development/2025/oct/13/astro-ambassadors-stargazers-himalayas-hanle-ladakh-india,travel agency,Organization
+https://www.theguardian.com/global-development/2025/oct/13/astro-ambassadors-stargazers-himalayas-hanle-ladakh-india,observatory,Facility
+https://www.theguardian.com/global-development/2025/oct/13/astro-ambassadors-stargazers-himalayas-hanle-ladakh-india,elder,Person
+https://www.theguardian.com/global-development/2025/oct/13/astro-ambassadors-stargazers-himalayas-hanle-ladakh-india,stars,CelestialBody
+https://www.theguardian.com/global-development/2025/oct/13/astro-ambassadors-stargazers-himalayas-hanle-ladakh-india,universe,Concept
+https://www.theguardian.com/global-development/2025/oct/13/astro-ambassadors-stargazers-himalayas-hanle-ladakh-india,Nawang Tsoundu,Person
+https://www.theguardian.com/global-development/2025/oct/13/astro-ambassadors-stargazers-himalayas-hanle-ladakh-india,Hanle’s 17th-century Buddhist monastery,Facility
+https://www.theguardian.com/global-development/2025/oct/13/astro-ambassadors-stargazers-himalayas-hanle-ladakh-india,Buddhist monastery,Facility
+https://www.theguardian.com/global-development/2025/oct/13/astro-ambassadors-stargazers-himalayas-hanle-ladakh-india,monks,Group
+https://www.theguardian.com/global-development/2025/oct/13/astro-ambassadors-stargazers-himalayas-hanle-ladakh-india,summer triangle,AstronomicalConcept
+https://www.theguardian.com/global-development/2025/oct/13/astro-ambassadors-stargazers-himalayas-hanle-ladakh-india,astronomy,ScientificField
+https://www.theguardian.com/global-development/2025/oct/13/astro-ambassadors-stargazers-himalayas-hanle-ladakh-india,Buddhist practice,CulturalPractice
+https://www.theguardian.com/global-development/2025/oct/13/astro-ambassadors-stargazers-himalayas-hanle-ladakh-india,dark skies,AstronomicalConcept
+https://www.theguardian.com/global-development/2025/oct/13/astro-ambassadors-stargazers-himalayas-hanle-ladakh-india,astrophotography,ScientificField
+https://www.theguardian.com/global-development/2025/oct/13/astro-ambassadors-stargazers-himalayas-hanle-ladakh-india,Hashika Raj,Person
+https://www.theguardian.com/global-development/2025/oct/13/astro-ambassadors-stargazers-himalayas-hanle-ladakh-india,energy-systems engineer,Occupation
+https://www.theguardian.com/global-development/2025/oct/13/astro-ambassadors-stargazers-himalayas-hanle-ladakh-india,Chennai,Location
+https://www.theguardian.com/global-development/2025/oct/13/astro-ambassadors-stargazers-himalayas-hanle-ladakh-india,Dorjey,Person
+https://www.theguardian.com/global-development/2025/oct/13/astro-ambassadors-stargazers-himalayas-hanle-ladakh-india,Bortle 1,AstronomicalConcept
+https://www.theguardian.com/global-development/2025/oct/13/astro-ambassadors-stargazers-himalayas-hanle-ladakh-india,China,Location
+https://www.theguardian.com/global-development/2025/oct/13/astro-ambassadors-stargazers-himalayas-hanle-ladakh-india,military camp,Facility
+https://www.theguardian.com/global-development/2025/oct/13/astro-ambassadors-stargazers-himalayas-hanle-ladakh-india,military commanders,Group
+https://www.theguardian.com/global-development/2025/oct/13/astro-ambassadors-stargazers-himalayas-hanle-ladakh-india,tourists,Group
+https://www.theguardian.com/global-development/2025/oct/13/astro-ambassadors-stargazers-himalayas-hanle-ladakh-india,diesel generator,Device
+https://www.theguardian.com/global-development/2025/oct/13/astro-ambassadors-stargazers-himalayas-hanle-ladakh-india,headlights,Device
+https://www.theguardian.com/global-development/2025/oct/13/astro-ambassadors-stargazers-himalayas-hanle-ladakh-india,dark sky reserve notices,Regulation
+https://www.theguardian.com/global-development/2025/oct/13/astro-ambassadors-stargazers-himalayas-hanle-ladakh-india,local authorities,Organization
+https://www.theguardian.com/global-development/2025/oct/13/astro-ambassadors-stargazers-himalayas-hanle-ladakh-india,annual star party,Event
+https://www.theguardian.com/global-development/2025/oct/13/astro-ambassadors-stargazers-himalayas-hanle-ladakh-india,astronomy enthusiasts,Group
